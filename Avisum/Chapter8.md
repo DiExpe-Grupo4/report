@@ -605,7 +605,7 @@ Las historias del To-Be Product Backlog se distribuyen en dos sprints siguiendo 
 
 _Tabla 23. To-Be Sprint Backlogs del proyecto - Elaboración propia._
 
-### 8.3.3.2. Implemented To-Be Landing Page Evidence
+#### 8.3.3.2. Implemented To-Be Landing Page Evidence
 
 Esta sección presenta el estado del Landing Page de Avisum durante la Experimentación. Las historias To-Be (Tabla 21) se concentran en la instrumentación del sistema, el panel de la empresa y la aplicación del conductor, por lo que el Landing Page se mantiene como la versión implementada en el Capítulo V, sin historias To-Be asociadas.
 
@@ -633,7 +633,7 @@ _Figura. Landing Page vigente durante la Experimentación - Elaboración propia.
 
 ---
 
-### 8.3.3.3. Implemented To-Be Frontend-Web Application Evidence
+#### 8.3.3.3. Implemented To-Be Frontend-Web Application Evidence
 
 Esta sección presenta la aplicación web, es decir, el panel de la empresa y el centro de operaciones, donde se implementaron las historias To-Be de los sprints de Experimentación.
 
@@ -671,7 +671,7 @@ _Figura. Vistas de la aplicación web durante la Experimentación - Elaboración
 
 ---
 
-### 8.3.3.4. Implemented To-Be Native-Mobile Application Evidence
+#### 8.3.3.4. Implemented To-Be Native-Mobile Application Evidence
 
 Esta sección presenta la aplicación móvil nativa del conductor, donde se implementaron las historias To-Be de los sprints de Experimentación.
 
@@ -706,7 +706,7 @@ _Figura. Pantallas de la aplicación móvil durante la Experimentación - Elabor
 
 ---
 
-### 8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence
+#### 8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence
 
 Esta sección presenta el backend, donde se implementaron las historias To-Be de los sprints de Experimentación: el registro de eventos, el etiquetado por experimento y condición, y la consulta de métricas.
 
@@ -743,7 +743,7 @@ _Figura. Backend y documentación OpenAPI durante la Experimentación - Elaborac
 
 ---
 
-### 8.3.3.6. Team Collaboration Insights
+#### 8.3.3.6. Team Collaboration Insights
 
 Esta sección muestra cómo se desarrolló el trabajo del equipo durante la Experimentación, con los analíticos de GitHub del Hito 3 y su interpretación.
 
