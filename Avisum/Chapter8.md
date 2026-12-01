@@ -605,7 +605,161 @@ Las historias del To-Be Product Backlog se distribuyen en dos sprints siguiendo 
 
 _Tabla 23. To-Be Sprint Backlogs del proyecto - Elaboración propia._
 
+### 8.3.3.2. Implemented To-Be Landing Page Evidence
 
+Esta sección presenta el estado del Landing Page de Avisum durante la Experimentación. Las historias To-Be (Tabla 21) se concentran en la instrumentación del sistema, el panel de la empresa y la aplicación del conductor, por lo que el Landing Page se mantiene como la versión implementada en el Capítulo V, sin historias To-Be asociadas.
+
+**URL desplegada:** https://lading-page-six-psi.vercel.app/
+
+**Stack:** React + TypeScript + Vite + Tailwind CSS, desplegado en Vercel.
+
+* Header y texto informativo
+
+  <img src="assets/img/visualizacionLanding.png" alt="Visualización Landing">
+
+* Estadísticas
+
+  <img src="assets/img/Estadistica.png" alt="Estadística">
+
+* Capas de defensa
+
+  <img src="assets/img/CapasDeDefensa.png" alt="Capas de Defensa">
+
+* Cómo funciona Avisum
+
+  <img src="assets/img/ComoFunciona.png" alt="Cómo funciona Avisum">
+
+_Figura. Landing Page vigente durante la Experimentación - Elaboración propia._
+
+---
+
+### 8.3.3.3. Implemented To-Be Frontend-Web Application Evidence
+
+Esta sección presenta la aplicación web, es decir, el panel de la empresa y el centro de operaciones, sobre la que se implementan las historias de los sprints de Experimentación.
+
+**URL desplegada:** https://avisum-frontend.vercel.app
+
+**Repositorio:** `github.com/DiExpe-Grupo4/Avisum-Frontend`
+
+**Stack:** Angular (standalone components + signals), organizado por bounded context.
+
+**Historias asociadas a la aplicación web:**
+
+| Sprint | Historia | Alcance en la web | Estado |
+|---|---|---|---|
+| Sprint 2 | US45 Marcar una alerta como atendida | Acción "Marcar como atendida" en el panel de la empresa | Por confirmar |
+| Sprint 3 | US39 Registrar eventos de atención en el panel | Registro de apertura de sesión, vista de alerta y consulta de unidad | Por confirmar |
+| Sprint 3 | US43 Consultar métricas del experimento | Vista de métricas por condición, con aviso de muestra insuficiente | Por confirmar |
+| Sprint 3 | US46 Resumir incidentes por zona y franja horaria | Vista del resumen de incidentes | Por confirmar |
+| Sprint 3 | US41 Registrar consultas al historial de alertas | Registro de la consulta al historial con hora y filtro | Por confirmar |
+
+_Tabla 24. Historias To-Be asociadas a la aplicación web - Elaboración propia._
+
+* Panel de administración. Muestra las alertas recientes con la acción "Resolver", sobre la que se agrega el estado "Atendida" (US45).
+
+  <img src="assets/img/PanelDeAdministracion.png" alt="Panel de administración">
+
+* Dashboard del conductor
+
+  <img src="assets/img/dashboardConductor.png" alt="Dashboard del conductor">
+
+* Mapa del conductor
+
+  <img src="assets/img/MapaConductor.png" alt="Mapa del conductor">
+
+_Figura. Vistas de la aplicación web vigentes durante la Experimentación - Elaboración propia._
+
+---
+
+### 8.3.3.4. Implemented To-Be Native-Mobile Application Evidence
+
+Esta sección presenta la aplicación móvil nativa del conductor sobre la que se implementan las historias de los sprints de Experimentación.
+
+**Historias asociadas a la aplicación móvil:**
+
+| Sprint | Historia | Alcance en la app móvil | Estado |
+|---|---|---|---|
+| Sprint 2 | US38 Registrar marcas de tiempo del ciclo de la alerta | Registro de la hora de activación de la alerta | Por confirmar |
+| Sprint 2 | US48 Guardar eventos sin conexión y sincronizarlos | Almacenamiento local de eventos y alertas, y sincronización al recuperar la señal con su marca de tiempo original | Por confirmar |
+| Sprint 2 | US42 Marcar sesiones y eventos de experimento | Indicador de sesión de experimento y condición en los eventos | Por confirmar |
+| Sprint 3 | US40 Registrar resultado y duración del inicio de servicio | Registro del resultado, el motivo y el tiempo de cada validación del conductor | Por confirmar |
+
+_Tabla 25. Historias To-Be asociadas a la aplicación móvil - Elaboración propia._
+
+* Pantalla principal con el botón de pánico (flujo sobre el que se registran las marcas de tiempo de US38)
+
+  ![Home](assets/img/nativemobile/home.jpeg)
+
+* Alerta en preparación
+
+  ![Alerta](assets/img/nativemobile/alerta.jpeg)
+
+* Alerta enviada (flujo que US48 debe conservar sin conexión)
+
+  ![Alerta enviada](assets/img/nativemobile/alerta-enviada.jpeg)
+
+* Escaneo y verificación del conductor (flujo de inicio de servicio de US40)
+
+  ![Verificación](assets/img/nativemobile/scan.jpeg)
+
+_Figura. Pantallas de la aplicación móvil vigentes durante la Experimentación - Elaboración propia._
+
+---
+
+### 8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence
+
+Esta sección presenta el backend sobre el que se implementan las historias de los sprints de Experimentación: el registro de eventos, el etiquetado por experimento y condición, y la consulta de métricas.
+
+**URL desplegada:** https://avisum-backendv2.onrender.com
+
+**Repositorio:** `github.com/DiExpe-Grupo4/avisum-backendv2`
+
+**Stack:** Spring Boot (Java), arquitectura DDD + CQRS, documentación con Springdoc/OpenAPI, desplegado con Docker en Render.
+
+**Historias asociadas al backend:**
+
+| Sprint | Historia | Alcance en el backend | Estado |
+|---|---|---|---|
+| Sprint 2 | US45 Marcar una alerta como atendida | Estado "Atendida" en la alerta; rechazo si la alerta no está confirmada | Por confirmar |
+| Sprint 2 | US38 Registrar marcas de tiempo del ciclo de la alerta | Campos de hora de activación, recepción y confirmación | Por confirmar |
+| Sprint 2 | US47 Endpoint de eventos de analytics | `POST /api/v1/events` con validación de tipo y marca de tiempo UTC | Por confirmar |
+| Sprint 2 | US42 Marcar sesiones y eventos de experimento | Indicador `experiment_session` y condición en los eventos | Por confirmar |
+| Sprint 3 | US44 Endpoint de métricas del experimento | `GET` de métricas por experimento, con error ante identificador inválido | Por confirmar |
+| Sprint 3 | US43 Consultar métricas del experimento | Cálculo de métricas por condición y número de observaciones | Por confirmar |
+| Sprint 3 | US46 Resumir incidentes por zona y franja horaria | Agrupación de alertas por zona y franja | Por confirmar |
+| Sprint 3 | US41, US40, US39 | Registro de consultas al historial, del inicio de servicio y de eventos del panel | Por confirmar |
+
+_Tabla 26. Historias To-Be asociadas al backend - Elaboración propia._
+
+* Backend desplegado
+
+  <img src="assets/img/BackendDeployado.png" alt="Backend desplegado">
+
+* Swagger del backend. Los endpoints To-Be se agregan a esta documentación.
+
+  <img src="assets/img/SwaggerDeployado.png" alt="Swagger desplegado">
+
+_Figura. Backend y documentación OpenAPI vigentes durante la Experimentación - Elaboración propia._
+
+---
+
+### 8.3.3.6. Team Collaboration Insights
+
+Esta sección muestra cómo se desarrolló el trabajo del equipo durante la Experimentación, con los analíticos de GitHub del Hito 3 y su interpretación.
+
+![Insights GitHub - Hito 3](assets/img/report_insight_hito3.png)
+
+_Figura. Contribuciones al repositorio del informe en el Hito 3 - Elaboración propia._
+
+![Network - Hito 3](assets/img/Network_3Avissum.png)
+
+_Figura. Network del repositorio en el Hito 3 - Elaboración propia._
+
+**Interpretación:**
+
+Entre el 10 de octubre y el 7 de noviembre de 2026, el repositorio del informe registra 17 commits en `main`, sin contar los de merge, repartidos entre cuatro colaboradores: CarlosBlancas969 con 6 commits (127 líneas agregadas y 18 eliminadas), MarlonLasarte con 5 (218 y 12), AbigailRV con 3 (98 y 62) y Lopescamos con 3 (790 y 3). La actividad se concentra en la semana del 9 de noviembre, que corresponde al cierre de los capítulos VII y VIII, y hay un commit aislado al inicio del período.
+
+La captura cubre hasta el 7 de noviembre, por lo que no incluye los aportes posteriores de los demás integrantes. Entre ellos están la sección 8.2 del 12 de noviembre, la edición de 8.3 del 11 de noviembre y el merge del PR #1 de `Capitulo8` del 29 de noviembre. El trabajo se coordinó con ramas por capítulo (`Capitulo6`, `Capitulo7`, `Capitulo8`) integradas en `develop` y luego en `main`.
 
 ### 8.3.4. To-Be Validation Interviews
 
