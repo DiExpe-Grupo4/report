@@ -774,3 +774,54 @@ Landing Page y Panel Administrativo Web (Dashboard SafeBus).
 
 
 ---
+
+
+## 8.6. To-Be Software Platform Pre-launch
+
+### 8.6.1. About-the-Product Intro Video
+
+El video About-the-Product presenta Avisum de forma promocional a dos públicos: los visitantes del Landing Page, que quieren entender el modelo de negocio y las características principales del producto, y los usuarios de las aplicaciones (conductores y personal de la central de operaciones), que quieren saber cómo realizar sus tareas con el sistema. El tono es directo, firme y cercano, el mismo que usa el Landing Page: protección táctica, sin intermediarios y sin demoras.
+
+**Ficha del video**
+
+| Campo | Detalle |
+|---|---|
+| Nombre del archivo | upc-pre-202610-1asi0732-[NRC]-[STARTUP]-about-the-product-sprint-[N].mp4 |
+| Formato | .mp4 |
+| Duración | [mm:ss] (rango exigido: de 1 a 3 minutos) |
+| Público objetivo | Visitantes del Landing Page y usuarios de las aplicaciones |
+| Orientación | Promocional |
+| URL Microsoft Stream / OneDrive del docente | [Video About-the-Product - Avisum](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318001_upc_edu_pe/IQAIbYfvqzc5R4tuTk9vCMfGAXwk8z14KS-TpgzkomAuRl8?e=hJcMnm) |
+
+
+**Pauta de secuencias**
+
+| Tiempo | Sección | Contenido en pantalla | Narración |
+|---|---|---|---|
+| 00:00 | Pantalla de presentación | Logo de Avisum con animación, lema "Cortamos la amenaza antes de que suba", música de fondo | (sin voz) |
+| 00:08 | El problema | Imágenes de transporte urbano de Lima, titulares y cifras sobre extorsión y asaltos a conductores | "Cada día, miles de conductores de transporte público en Lima trabajan expuestos a la extorsión y al asalto, y pidiendo ayuda solo cuando ya es tarde." |
+| 00:25 | La solución | Aparece Avisum sobre el mapa de la ciudad | "Avisum es un sistema de seguridad para el transporte urbano que protege al conductor y le da a la empresa el control de su flota en tiempo real." |
+| 00:40 | Modelo de negocio | Gráfico simple: empresa de transporte contrata, conductores usan la app, la central monitorea | "Las empresas de transporte contratan Avisum. Sus conductores usan la aplicación en cada turno y la central de operaciones monitorea la flota completa." |
+| 01:00 | Característica 1: verificación de identidad | Pantalla de ingreso del conductor con su código | "Cada turno empieza con un código digital único. La unidad solo queda habilitada cuando el conductor se identifica." |
+| 01:15 | Característica 2: botón de pánico | Grabación de pantalla: el conductor inicia turno y pulsa el botón de pánico | "Ante un peligro, un solo botón abre un canal directo con la central, con ubicación, ruta y placa de la unidad, sin delatar al conductor." |
+| 01:35 | Característica 3: panel y mapa de flota | Panel de administración con alertas activas, mapa con buses y botón de resolver alerta | "La central ve toda la flota en un tablero: dónde está cada unidad, qué alertas hay y cuánto tarda la respuesta." |
+| 01:55 | Gestión de conductores | Formulario de alta de conductor y correo de bienvenida recibido | "Registrar a un conductor toma segundos: recibe su código de acceso por correo y está listo para su turno." |
+| 02:10 | Opiniones | Testimonio de un conductor y testimonio de un administrador o jefe de operaciones | [frases reales de las entrevistas de validación] |
+| 02:35 | Cierre | Logo, enlace a la página, llamado a la acción "Solicita una demo" | "Avisum. Cortamos la amenaza antes de que suba. Visítanos y pide tu demostración." |
+
+**Cumplimiento del enunciado**
+
+| Requisito del curso | Cómo se cumple |
+|---|---|
+| Duración de 1 a 3 minutos | [mm:ss] |
+| Orientación promocional | Narración enfocada en beneficios y llamado a la acción |
+| Resume el modelo de negocio | Escena de 00:40 |
+| Muestra características y beneficios | Escenas de 01:00 a 01:55 |
+| Escenas de interacción con el producto | Grabaciones de pantalla de la app del conductor y del panel de administración |
+| Al menos una opinión por segmento objetivo | Testimonios de la escena de 02:10: conductor y administrador |
+| Pantalla inicial, música de fondo, branding | Escena de 00:00 y logo en todo el video |
+| Subido a Microsoft Stream y YouTube | URLs en la ficha |
+| Incrustado en el Landing Page | Sección [nombre de la sección] del Landing Page |
+
+
+[Screenshot Video About-the-Product](assets/img/VideoAboutProduct_screenshot.png)
