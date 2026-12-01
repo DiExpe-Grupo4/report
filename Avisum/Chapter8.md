@@ -604,3 +604,173 @@ Las historias del To-Be Product Backlog se distribuyen en dos sprints siguiendo 
 | Sprint 3 | US41 | Registrar consultas al historial de alertas | Registrar la consulta al historial con hora y filtro; registrar las búsquedas sin resultados | 2 |
 
 _Tabla 23. To-Be Sprint Backlogs del proyecto - Elaboración propia._
+
+
+
+### 8.3.4. To-Be Validation Interviews
+
+#### 8.3.4.1. Diseño de Entrevistas
+
+**Segmento objetivo 1: Conductores (Operarios de transporte público)**
+
+**Elementos a validar:**  
+Aplicación móvil del conductor y experiencia operativa durante el servicio.
+
+**User Flows a validar**
+
+**1. Inicio y gestión de turno**
+- Iniciar sesión como conductor.
+- Visualizar turno asignado.
+- Revisar ruta, unidad y horario.
+- Iniciar y finalizar servicio.
+
+**2. Reporte de incidencias y alertas**
+- Registrar una emergencia o problema durante el recorrido.
+- Enviar alerta al centro de control.
+- Visualizar confirmación de atención.
+
+**3. Seguimiento del recorrido**
+- Revisar información de la ruta.
+- Consultar estado del viaje.
+- Ver información del servicio en tiempo real.
+
+**4. Registro de pasajeros**
+- Revisar cantidad de pasajeros.
+- Actualizar información del servicio.
+
+**Tareas asignadas**
+1. Ingresar al aplicativo con sus credenciales.
+2. Revisar el turno asignado.
+3. Identificar ruta y unidad asignada.
+4. Iniciar un servicio de transporte.
+5. Simular una alerta de emergencia.
+6. Verificar que la alerta llegue al centro de control.
+7. Finalizar el turno y revisar el resumen del servicio.
+
+**Preguntas de validación**
+1. ¿La información mostrada al iniciar sesión permite entender rápidamente el servicio?
+2. ¿El proceso de iniciar y finalizar un turno es sencillo para su trabajo diario?
+3. ¿Registrar una emergencia o enviar una alerta sería fácil durante una situación real?
+4. ¿La información del recorrido en tiempo real ayudaría a mejorar su trabajo?
+5. ¿Qué parte de la aplicación considera más útil y qué debería mejorar?
+6. Del 1 al 5, ¿qué tan probable sería utilizar esta aplicación durante sus jornadas? ¿Por qué?
+
+
+**Segmento objetivo 2: Empresas / Consorcios de transporte público**
+
+**Elementos a validar:**  
+Landing Page y Panel Administrativo Web (Dashboard SafeBus).
+
+**User Flows a validar**
+
+**1. Gestión administrativa (ADMIN)**
+- Ingresar al panel administrativo.
+- Revisar centro de control.
+- Gestionar conductores.
+- Revisar unidades asignadas.
+- Consultar historial de turnos.
+- Visualizar estado de servicios.
+
+**2. Monitoreo y control operativo**
+- Revisar vehículos activos.
+- Consultar rutas en operación.
+- Visualizar información en tiempo real.
+- Identificar incidencias.
+
+**3. Gestión de alertas**
+- Recibir alerta enviada por conductor.
+- Revisar información del incidente.
+- Dar seguimiento al evento.
+
+**4. Reportes operativos**
+- Revisar resumen del servicio.
+- Consultar kilómetros recorridos.
+- Revisar pasajeros registrados.
+- Analizar rendimiento operativo.
+
+**Tareas asignadas**
+1. Explorar el Landing Page e identificar qué problema resuelve SafeBus.
+2. Ingresar al dashboard administrativo.
+3. Revisar conductores registrados.
+4. Consultar una unidad asignada.
+5. Revisar historial de turnos.
+6. Identificar un servicio finalizado.
+7. Revisar una alerta generada.
+8. Consultar resumen operativo del día.
+
+**Preguntas de validación**
+1. ¿El dashboard permite encontrar fácilmente la información necesaria para controlar conductores, unidades y servicios?
+2. ¿La gestión de turnos e historial de operaciones ayudaría a mejorar el control de la empresa?
+3. ¿La información de una alerta es suficiente para tomar decisiones ante una incidencia?
+4. ¿La visualización del estado de vehículos y servicios en tiempo real facilita la supervisión?
+5. ¿Qué funcionalidad considera más importante y qué aspecto debería mejorarse?
+6. Del 1 al 5, ¿qué tan probable sería implementar SafeBus en su empresa? ¿Por qué?
+
+#### 8.3.4.2. Registro de Entrevistas
+
+**User Persona del Segmento Objetivo 1: Personas con plantas en casa**
+
+- **Nombres y apellidos:** **PABLO CHACOT** 
+- **Género:** Masculino
+- **Edad:** 22 años
+
+<div align="center">
+      <img src= "assets/img/Entrevista Paco Segmento 1.png" alt="Entrevista Paco Segmento 1" >
+
+</div>
+
+- **Inicio:** 0:00
+- **Duración:** 6:59 min
+- **URL:** [[https://upcedupe-my.sharepoint.com/:v:/g/personal/u202311082_upc_edu_pe/IQDu-vGArPjvQZbIJN1-flTDAfRFYF3reEetcAV8P1jpORY?](https://youtu.be/-4608rQgS-Y) e=wT3QkQ&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://youtu.be/-4608rQgS-Y)
+- **Resumen:** Paco percibe la aplicación como una herramienta clara y fácil de usar, mostrando comodidad y familiaridad con cada paso que se le presenta. Repite varias veces que el sistema es “sencillo” e “intuitivo”, lo que refleja que no encuentra fricciones ni confusiones en el flujo. También valora especialmente la utilidad práctica de los sensores y las alertas, porque entiende que aportan información clave para la seguridad durante la actividad del transporte público. En general, su actitud es positiva, receptiva y sin objeciones técnicas importantes, transmitiendo que la app le parece funcional, bien organizada y adecuada para usuarios que quieren gestionar su seguridad.
+
+
+---
+
+- **Nombres y apellidos:** **VANESSA NUÑEZ** 
+- **Género:** FEMENINO
+- **Edad:** 26 años
+
+<div align="center">
+      <img src= "assets/img/Entrevista Vanessa Segmento 1.png" alt="Entrevista Vanesssa Segmento 1" >
+</div>
+
+- **Inicio:** 0:00
+- **Duración:** 4:05 min
+- **URL:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231c197_upc_edu_pe/IQBAPbPzZ9LaRLTMuplI1HgtAb3jY5Yyp_9oBWWvl_uLqoI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Nlzd3P](https://youtu.be/9hNV2Dpi0Bg)
+- **Resumen:** Andre entiende la aplicación sin dificultad y siente que todo está ordenado y fácil de navegar. A lo largo de la demostración comenta que los procesos ingresar, ver el dashboard, registrar rutas, crear sensores y dispositivos le resultan claros y nada confusos. Le parece especialmente útil que la app permita vincular sensores y mostrar alertas, porque lo ve como algo realmente práctico para cuidar mejor las rutas. En general, transmite una impresión positiva: considera que la herramienta funciona bien, es intuitiva y podría ser utilizada sin problemas por cualquier transportista. 
+
+
+
+**User Persona del Segmento Objetivo 2: Representantes de Consorcios**
+
+- **Nombres y apellidos:** **FRANCO ALCOCER** 
+- **Género:** Masculino
+- **Edad:** 25 años
+
+<div align="center">
+      <img src= "assets/img/Entrevista Franco Segmento 2.png" alt="Entrevista Franco Segmento 2">
+</div>
+
+- **Inicio:** 0:00
+- **Duración:** 10:44 min
+- **URL:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a352_upc_edu_pe/IQA3t8o3QYH8Q5MS_7G5JtQbAZmaOU4UJSALY0YLktrarOo?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=MEaIVx](https://youtu.be/hXUC10LIUPg) 
+- **Resumen:** Franco transmite que la aplicación le resulta clara, ordenada y muy fácil de usar desde el inicio. Percibe que todo el flujo, desde la landing page hasta alertas es intuitivo, sin pasos confusos. La información está bien presentada, es relevante y le permite entender rápidamente cómo funciona cada sección. También valora que los formularios sean breves y que la navegación sea directa. En general, su impresión es positiva, siente que la app está bien estructurada, que cada parte cumple su propósito y que todas las funciones aportan valor a la experiencia del usuario. 
+
+
+---
+- **Nombres y apellidos:** **CARO CASTILO** 
+- **Género:** Femenino
+- **Edad:** 25 años
+
+<div align="center">
+      <img src= "assets/img/Entrevista Caro Segmento 2.png" alt="Entrevista Vanesssa Segmento 2" >
+</div>
+
+- **Inicio:** 0:00
+- **Duración:** 6:25 min
+- **URL:** h[ttps://upcedupe-my.sharepoint.com/:v:/g/personal/u202323243_upc_edu_pe/IQDvG7qcbLA4SpbyXvgeLP6zAZK4JCsJsvKpmLwuEPqTFp4?e=TL1NWp&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://youtu.be/eNBxgPOn_I4) 
+- **Resumen:** Caro percibe que toda la aplicación es clara, directa y fácil de usar. Desde la landing page siente que la información está bien explicada y no encuentra ningún obstáculo para entender las funciones gratuitas ni para navegar. El formulario de registro le parece rápido y lógico, con los datos justos y necesarios. Al llegar al dashboard, entiende de inmediato cómo moverse entre secciones y considera que agregar una ruta es un proceso muy intuitivo, ya que todo está ordenado y bien identificado. También interpreta el módulo de administrador como una herramienta útil para organizar sus seguiminentos y anotar fechas, complicaciones y prioridades. En resumen, su impresión global es positiva: siente que la plataforma es sencilla, funcional y pensada para que cualquier usuario la pueda utilizar sin complicaciones.   
+
+
+---
