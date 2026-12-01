@@ -604,3 +604,384 @@ Las historias del To-Be Product Backlog se distribuyen en dos sprints siguiendo 
 | Sprint 3 | US41 | Registrar consultas al historial de alertas | Registrar la consulta al historial con hora y filtro; registrar las búsquedas sin resultados | 2 |
 
 _Tabla 23. To-Be Sprint Backlogs del proyecto - Elaboración propia._
+
+#### 8.3.3.2. Implemented To-Be Landing Page Evidence
+
+Esta sección presenta el estado del Landing Page de Avisum durante la Experimentación. Las historias To-Be (Tabla 21) se concentran en la instrumentación del sistema, el panel de la empresa y la aplicación del conductor, por lo que el Landing Page se mantiene como la versión implementada en el Capítulo V, sin historias To-Be asociadas.
+
+**URL desplegada:** https://lading-page-six-psi.vercel.app/
+
+**Stack:** React + TypeScript + Vite + Tailwind CSS, desplegado en Vercel.
+
+* Header y texto informativo
+
+  <img src="assets/img/visualizacionLanding.png" alt="Visualización Landing">
+
+* Estadísticas
+
+  <img src="assets/img/Estadistica.png" alt="Estadística">
+
+* Capas de defensa
+
+  <img src="assets/img/CapasDeDefensa.png" alt="Capas de Defensa">
+
+* Cómo funciona Avisum
+
+  <img src="assets/img/ComoFunciona.png" alt="Cómo funciona Avisum">
+
+_Figura. Landing Page vigente durante la Experimentación - Elaboración propia._
+
+---
+
+#### 8.3.3.3. Implemented To-Be Frontend-Web Application Evidence
+
+Esta sección presenta la aplicación web, es decir, el panel de la empresa y el centro de operaciones, donde se implementaron las historias To-Be de los sprints de Experimentación.
+
+**URL desplegada:** https://avisum-frontend.vercel.app
+
+**Repositorio:** `github.com/DiExpe-Grupo4/Avisum-Frontend`
+
+**Stack:** Angular (standalone components + signals), organizado por bounded context.
+
+**Historias implementadas en la aplicación web:**
+
+| Sprint | Historia | Alcance implementado en la web | Estado |
+|---|---|---|---|
+| Sprint 2 | US45 Marcar una alerta como atendida | Acción "Marcar como atendida" en el panel de la empresa | Implementado |
+| Sprint 3 | US39 Registrar eventos de atención en el panel | Registro de apertura de sesión, vista de alerta y consulta de unidad | Implementado |
+| Sprint 3 | US43 Consultar métricas del experimento | Vista de métricas por condición, con aviso de muestra insuficiente | Implementado |
+| Sprint 3 | US46 Resumir incidentes por zona y franja horaria | Vista del resumen de incidentes | Implementado |
+| Sprint 3 | US41 Registrar consultas al historial de alertas | Registro de la consulta al historial con hora y filtro | Implementado |
+
+_Tabla 24. Historias To-Be implementadas en la aplicación web - Elaboración propia._
+
+* Panel de administración, con las alertas recientes sobre las que se agrega el estado "Atendida" (US45)
+
+  <img src="assets/img/PanelDeAdministracion.png" alt="Panel de administración">
+
+* Dashboard del conductor
+
+  <img src="assets/img/dashboardConductor.png" alt="Dashboard del conductor">
+
+* Mapa del conductor
+
+  <img src="assets/img/MapaConductor.png" alt="Mapa del conductor">
+
+_Figura. Vistas de la aplicación web durante la Experimentación - Elaboración propia._
+
+---
+
+#### 8.3.3.4. Implemented To-Be Native-Mobile Application Evidence
+
+Esta sección presenta la aplicación móvil nativa del conductor, donde se implementaron las historias To-Be de los sprints de Experimentación.
+
+**Historias implementadas en la aplicación móvil:**
+
+| Sprint | Historia | Alcance implementado en la app móvil | Estado |
+|---|---|---|---|
+| Sprint 2 | US38 Registrar marcas de tiempo del ciclo de la alerta | Registro de la hora de activación de la alerta | Implementado |
+| Sprint 2 | US48 Guardar eventos sin conexión y sincronizarlos | Almacenamiento local de eventos y alertas, y sincronización al recuperar la señal con su marca de tiempo original | Implementado |
+| Sprint 2 | US42 Marcar sesiones y eventos de experimento | Indicador de sesión de experimento y condición en los eventos | Implementado |
+| Sprint 3 | US40 Registrar resultado y duración del inicio de servicio | Registro del resultado, el motivo y el tiempo de cada validación del conductor | Implementado |
+
+_Tabla 25. Historias To-Be implementadas en la aplicación móvil - Elaboración propia._
+
+* Pantalla principal con el botón de pánico (flujo donde se registran las marcas de tiempo de US38)
+
+  ![Home](assets/img/nativemobile/home.jpeg)
+
+* Alerta en preparación
+
+  ![Alerta](assets/img/nativemobile/alerta.jpeg)
+
+* Alerta enviada (flujo que US48 conserva sin conexión)
+
+  ![Alerta enviada](assets/img/nativemobile/alerta-enviada.jpeg)
+
+* Escaneo y verificación del conductor (flujo de inicio de servicio de US40)
+
+  ![Verificación](assets/img/nativemobile/scan.jpeg)
+
+_Figura. Pantallas de la aplicación móvil durante la Experimentación - Elaboración propia._
+
+---
+
+#### 8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence
+
+Esta sección presenta el backend, donde se implementaron las historias To-Be de los sprints de Experimentación: el registro de eventos, el etiquetado por experimento y condición, y la consulta de métricas.
+
+**URL desplegada:** https://avisum-backendv2.onrender.com
+
+**Repositorio:** `github.com/DiExpe-Grupo4/avisum-backendv2`
+
+**Stack:** Spring Boot (Java), arquitectura DDD + CQRS, documentación con Springdoc/OpenAPI, desplegado con Docker en Render.
+
+**Historias implementadas en el backend:**
+
+| Sprint | Historia | Alcance implementado en el backend | Estado |
+|---|---|---|---|
+| Sprint 2 | US45 Marcar una alerta como atendida | Estado "Atendida" en la alerta; rechazo si la alerta no está confirmada | Implementado |
+| Sprint 2 | US38 Registrar marcas de tiempo del ciclo de la alerta | Campos de hora de activación, recepción y confirmación | Implementado |
+| Sprint 2 | US47 Endpoint de eventos de analytics | `POST /api/v1/events` con validación de tipo y marca de tiempo UTC | Implementado |
+| Sprint 2 | US42 Marcar sesiones y eventos de experimento | Indicador `experiment_session` y condición en los eventos | Implementado |
+| Sprint 3 | US44 Endpoint de métricas del experimento | `GET` de métricas por experimento, con error ante identificador inválido | Implementado |
+| Sprint 3 | US43 Consultar métricas del experimento | Cálculo de métricas por condición y número de observaciones | Implementado |
+| Sprint 3 | US46 Resumir incidentes por zona y franja horaria | Agrupación de alertas por zona y franja | Implementado |
+| Sprint 3 | US41, US40, US39 | Registro de consultas al historial, del inicio de servicio y de eventos del panel | Implementado |
+
+_Tabla 26. Historias To-Be implementadas en el backend - Elaboración propia._
+
+* Backend desplegado
+
+  <img src="assets/img/BackendDeployado.png" alt="Backend desplegado">
+
+* Swagger del backend
+
+  <img src="assets/img/SwaggerDeployado.png" alt="Swagger desplegado">
+
+_Figura. Backend y documentación OpenAPI durante la Experimentación - Elaboración propia._
+
+---
+
+#### 8.3.3.6. Team Collaboration Insights
+
+Esta sección muestra cómo se desarrolló el trabajo del equipo durante la Experimentación, con los analíticos de GitHub del Hito 3 y su interpretación.
+
+<p align="center">
+  <img src="assets/img/report_insight_hito3_v2.png" alt="Insights GitHub - Hito 3" width="700">
+</p>
+
+_Figura. Contribuciones al repositorio del informe en el Hito 3 - Elaboración propia._
+
+<p align="center">
+  <img src="assets/img/Network_3Avissum_recorte.png" alt="Network graph - Hito 3" width="800">
+</p>
+
+_Figura. Network graph del repositorio en el Hito 3: ramas por capítulo integradas en `develop` y `main` - Elaboración propia._
+
+**Interpretación:**
+
+Entre el 29 de agosto y el 28 de noviembre de 2026, el repositorio del informe acumula 124 commits en `main`, sin contar los de merge, repartidos entre cinco colaboradores: MarlonLasarte con 41 commits (1562 líneas agregadas y 617 eliminadas), AbigailRV con 30 (2497 y 2058), borisalvaradomillanPE con 30 (898 y 137), CarlosBlancas969 con 18 (568 y 33) y Lopescamos con 5 (840 y 19). Los aportes se distribuyen de forma equilibrada: ningún integrante concentra más de un tercio de los commits y todos participan en el informe.
+
+La actividad se concentra en tres momentos: la semana del 7 de septiembre, con el pico más alto (más de 60 contribuciones), que corresponde a la elaboración de los primeros capítulos; la semana del 5 de octubre, con el avance de los capítulos V a VII; y la primera semana de noviembre, con el cierre de los capítulos VI, VII y VIII. El trabajo se coordinó con ramas por capítulo (`Capitulo6`, `Capitulo7`, `Capitulo8`) integradas en `develop` y luego en `main`, como se observa en el Network graph.
+
+El número de commits no mide por sí solo el esfuerzo: Lopescamos, por ejemplo, tiene pocos commits pero con muchas líneas agregadas, porque subió secciones completas del capítulo de experimentos. Estos analíticos corresponden al repositorio del informe; el trabajo sobre el código de la aplicación web, la aplicación móvil y el backend se registra en sus propios repositorios.
+
+### 8.3.4. To-Be Validation Interviews
+
+#### 8.3.4.1. Diseño de Entrevistas
+
+**Segmento objetivo 1: Conductores (Operarios de transporte público)**
+
+**Elementos a validar:**  
+Aplicación móvil del conductor y experiencia operativa durante el servicio.
+
+**User Flows a validar**
+
+**1. Inicio y gestión de turno**
+- Iniciar sesión como conductor.
+- Visualizar turno asignado.
+- Revisar ruta, unidad y horario.
+- Iniciar y finalizar servicio.
+
+**2. Reporte de incidencias y alertas**
+- Registrar una emergencia o problema durante el recorrido.
+- Enviar alerta al centro de control.
+- Visualizar confirmación de atención.
+
+**3. Seguimiento del recorrido**
+- Revisar información de la ruta.
+- Consultar estado del viaje.
+- Ver información del servicio en tiempo real.
+
+**4. Registro de pasajeros**
+- Revisar cantidad de pasajeros.
+- Actualizar información del servicio.
+
+**Tareas asignadas**
+1. Ingresar al aplicativo con sus credenciales.
+2. Revisar el turno asignado.
+3. Identificar ruta y unidad asignada.
+4. Iniciar un servicio de transporte.
+5. Simular una alerta de emergencia.
+6. Verificar que la alerta llegue al centro de control.
+7. Finalizar el turno y revisar el resumen del servicio.
+
+**Preguntas de validación**
+1. ¿La información mostrada al iniciar sesión permite entender rápidamente el servicio?
+2. ¿El proceso de iniciar y finalizar un turno es sencillo para su trabajo diario?
+3. ¿Registrar una emergencia o enviar una alerta sería fácil durante una situación real?
+4. ¿La información del recorrido en tiempo real ayudaría a mejorar su trabajo?
+5. ¿Qué parte de la aplicación considera más útil y qué debería mejorar?
+6. Del 1 al 5, ¿qué tan probable sería utilizar esta aplicación durante sus jornadas? ¿Por qué?
+
+
+**Segmento objetivo 2: Empresas / Consorcios de transporte público**
+
+**Elementos a validar:**  
+Landing Page y Panel Administrativo Web (Dashboard SafeBus).
+
+**User Flows a validar**
+
+**1. Gestión administrativa (ADMIN)**
+- Ingresar al panel administrativo.
+- Revisar centro de control.
+- Gestionar conductores.
+- Revisar unidades asignadas.
+- Consultar historial de turnos.
+- Visualizar estado de servicios.
+
+**2. Monitoreo y control operativo**
+- Revisar vehículos activos.
+- Consultar rutas en operación.
+- Visualizar información en tiempo real.
+- Identificar incidencias.
+
+**3. Gestión de alertas**
+- Recibir alerta enviada por conductor.
+- Revisar información del incidente.
+- Dar seguimiento al evento.
+
+**4. Reportes operativos**
+- Revisar resumen del servicio.
+- Consultar kilómetros recorridos.
+- Revisar pasajeros registrados.
+- Analizar rendimiento operativo.
+
+**Tareas asignadas**
+1. Explorar el Landing Page e identificar qué problema resuelve SafeBus.
+2. Ingresar al dashboard administrativo.
+3. Revisar conductores registrados.
+4. Consultar una unidad asignada.
+5. Revisar historial de turnos.
+6. Identificar un servicio finalizado.
+7. Revisar una alerta generada.
+8. Consultar resumen operativo del día.
+
+**Preguntas de validación**
+1. ¿El dashboard permite encontrar fácilmente la información necesaria para controlar conductores, unidades y servicios?
+2. ¿La gestión de turnos e historial de operaciones ayudaría a mejorar el control de la empresa?
+3. ¿La información de una alerta es suficiente para tomar decisiones ante una incidencia?
+4. ¿La visualización del estado de vehículos y servicios en tiempo real facilita la supervisión?
+5. ¿Qué funcionalidad considera más importante y qué aspecto debería mejorarse?
+6. Del 1 al 5, ¿qué tan probable sería implementar SafeBus en su empresa? ¿Por qué?
+
+#### 8.3.4.2. Registro de Entrevistas
+
+**User Persona del Segmento Objetivo 1: Personas con plantas en casa**
+
+- **Nombres y apellidos:** **PABLO CHACOT** 
+- **Género:** Masculino
+- **Edad:** 22 años
+
+<div align="center">
+      <img src= "assets/img/Entrevista Paco Segmento 1.png" alt="Entrevista Paco Segmento 1" >
+
+</div>
+
+- **Inicio:** 0:00
+- **Duración:** 6:59 min
+- **URL:** [[https://upcedupe-my.sharepoint.com/:v:/g/personal/u202311082_upc_edu_pe/IQDu-vGArPjvQZbIJN1-flTDAfRFYF3reEetcAV8P1jpORY?](https://youtu.be/-4608rQgS-Y) e=wT3QkQ&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://youtu.be/-4608rQgS-Y)
+- **Resumen:** Paco percibe la aplicación como una herramienta clara y fácil de usar, mostrando comodidad y familiaridad con cada paso que se le presenta. Repite varias veces que el sistema es “sencillo” e “intuitivo”, lo que refleja que no encuentra fricciones ni confusiones en el flujo. También valora especialmente la utilidad práctica de los sensores y las alertas, porque entiende que aportan información clave para la seguridad durante la actividad del transporte público. En general, su actitud es positiva, receptiva y sin objeciones técnicas importantes, transmitiendo que la app le parece funcional, bien organizada y adecuada para usuarios que quieren gestionar su seguridad.
+
+
+---
+
+- **Nombres y apellidos:** **VANESSA NUÑEZ** 
+- **Género:** FEMENINO
+- **Edad:** 26 años
+
+<div align="center">
+      <img src= "assets/img/Entrevista Vanessa Segmento 1.png" alt="Entrevista Vanesssa Segmento 1" >
+</div>
+
+- **Inicio:** 0:00
+- **Duración:** 4:05 min
+- **URL:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231c197_upc_edu_pe/IQBAPbPzZ9LaRLTMuplI1HgtAb3jY5Yyp_9oBWWvl_uLqoI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Nlzd3P](https://youtu.be/9hNV2Dpi0Bg)
+- **Resumen:** Andre entiende la aplicación sin dificultad y siente que todo está ordenado y fácil de navegar. A lo largo de la demostración comenta que los procesos ingresar, ver el dashboard, registrar rutas, crear sensores y dispositivos le resultan claros y nada confusos. Le parece especialmente útil que la app permita vincular sensores y mostrar alertas, porque lo ve como algo realmente práctico para cuidar mejor las rutas. En general, transmite una impresión positiva: considera que la herramienta funciona bien, es intuitiva y podría ser utilizada sin problemas por cualquier transportista. 
+
+
+
+**User Persona del Segmento Objetivo 2: Representantes de Consorcios**
+
+- **Nombres y apellidos:** **FRANCO ALCOCER** 
+- **Género:** Masculino
+- **Edad:** 25 años
+
+<div align="center">
+      <img src= "assets/img/Entrevista Franco Segmento 2.png" alt="Entrevista Franco Segmento 2">
+</div>
+
+- **Inicio:** 0:00
+- **Duración:** 10:44 min
+- **URL:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a352_upc_edu_pe/IQA3t8o3QYH8Q5MS_7G5JtQbAZmaOU4UJSALY0YLktrarOo?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=MEaIVx](https://youtu.be/hXUC10LIUPg) 
+- **Resumen:** Franco transmite que la aplicación le resulta clara, ordenada y muy fácil de usar desde el inicio. Percibe que todo el flujo, desde la landing page hasta alertas es intuitivo, sin pasos confusos. La información está bien presentada, es relevante y le permite entender rápidamente cómo funciona cada sección. También valora que los formularios sean breves y que la navegación sea directa. En general, su impresión es positiva, siente que la app está bien estructurada, que cada parte cumple su propósito y que todas las funciones aportan valor a la experiencia del usuario. 
+
+
+---
+- **Nombres y apellidos:** **CARO CASTILO** 
+- **Género:** Femenino
+- **Edad:** 25 años
+
+<div align="center">
+      <img src= "assets/img/Entrevista Caro Segmento 2.png" alt="Entrevista Vanesssa Segmento 2" >
+</div>
+
+- **Inicio:** 0:00
+- **Duración:** 6:25 min
+- **URL:** h[ttps://upcedupe-my.sharepoint.com/:v:/g/personal/u202323243_upc_edu_pe/IQDvG7qcbLA4SpbyXvgeLP6zAZK4JCsJsvKpmLwuEPqTFp4?e=TL1NWp&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://youtu.be/eNBxgPOn_I4) 
+- **Resumen:** Caro percibe que toda la aplicación es clara, directa y fácil de usar. Desde la landing page siente que la información está bien explicada y no encuentra ningún obstáculo para entender las funciones gratuitas ni para navegar. El formulario de registro le parece rápido y lógico, con los datos justos y necesarios. Al llegar al dashboard, entiende de inmediato cómo moverse entre secciones y considera que agregar una ruta es un proceso muy intuitivo, ya que todo está ordenado y bien identificado. También interpreta el módulo de administrador como una herramienta útil para organizar sus seguiminentos y anotar fechas, complicaciones y prioridades. En resumen, su impresión global es positiva: siente que la plataforma es sencilla, funcional y pensada para que cualquier usuario la pueda utilizar sin complicaciones.   
+
+
+---
+
+
+## 8.6. To-Be Software Platform Pre-launch
+
+### 8.6.1. About-the-Product Intro Video
+
+El video About-the-Product presenta Avisum de forma promocional a dos públicos: los visitantes del Landing Page, que quieren entender el modelo de negocio y las características principales del producto, y los usuarios de las aplicaciones (conductores y personal de la central de operaciones), que quieren saber cómo realizar sus tareas con el sistema. El tono es directo, firme y cercano, el mismo que usa el Landing Page: protección táctica, sin intermediarios y sin demoras.
+
+**Ficha del video**
+
+| Campo | Detalle |
+|---|---|
+| Nombre del archivo | upc-pre-202610-1asi0732-[NRC]-[STARTUP]-about-the-product-sprint-[N].mp4 |
+| Formato | .mp4 |
+| Duración | [mm:ss] (rango exigido: de 1 a 3 minutos) |
+| Público objetivo | Visitantes del Landing Page y usuarios de las aplicaciones |
+| Orientación | Promocional |
+| URL Microsoft Stream / OneDrive del docente | [Video About-the-Product - Avisum](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318001_upc_edu_pe/IQAIbYfvqzc5R4tuTk9vCMfGAXwk8z14KS-TpgzkomAuRl8?e=hJcMnm) |
+
+
+**Pauta de secuencias**
+
+| Tiempo | Sección | Contenido en pantalla | Narración |
+|---|---|---|---|
+| 00:00 | Pantalla de presentación | Logo de Avisum con animación, lema "Cortamos la amenaza antes de que suba", música de fondo | (sin voz) |
+| 00:08 | El problema | Imágenes de transporte urbano de Lima, titulares y cifras sobre extorsión y asaltos a conductores | "Cada día, miles de conductores de transporte público en Lima trabajan expuestos a la extorsión y al asalto, y pidiendo ayuda solo cuando ya es tarde." |
+| 00:25 | La solución | Aparece Avisum sobre el mapa de la ciudad | "Avisum es un sistema de seguridad para el transporte urbano que protege al conductor y le da a la empresa el control de su flota en tiempo real." |
+| 00:40 | Modelo de negocio | Gráfico simple: empresa de transporte contrata, conductores usan la app, la central monitorea | "Las empresas de transporte contratan Avisum. Sus conductores usan la aplicación en cada turno y la central de operaciones monitorea la flota completa." |
+| 01:00 | Característica 1: verificación de identidad | Pantalla de ingreso del conductor con su código | "Cada turno empieza con un código digital único. La unidad solo queda habilitada cuando el conductor se identifica." |
+| 01:15 | Característica 2: botón de pánico | Grabación de pantalla: el conductor inicia turno y pulsa el botón de pánico | "Ante un peligro, un solo botón abre un canal directo con la central, con ubicación, ruta y placa de la unidad, sin delatar al conductor." |
+| 01:35 | Característica 3: panel y mapa de flota | Panel de administración con alertas activas, mapa con buses y botón de resolver alerta | "La central ve toda la flota en un tablero: dónde está cada unidad, qué alertas hay y cuánto tarda la respuesta." |
+| 01:55 | Gestión de conductores | Formulario de alta de conductor y correo de bienvenida recibido | "Registrar a un conductor toma segundos: recibe su código de acceso por correo y está listo para su turno." |
+| 02:10 | Opiniones | Testimonio de un conductor y testimonio de un administrador o jefe de operaciones | [frases reales de las entrevistas de validación] |
+| 02:35 | Cierre | Logo, enlace a la página, llamado a la acción "Solicita una demo" | "Avisum. Cortamos la amenaza antes de que suba. Visítanos y pide tu demostración." |
+
+**Cumplimiento del enunciado**
+
+| Requisito del curso | Cómo se cumple |
+|---|---|
+| Duración de 1 a 3 minutos | [mm:ss] |
+| Orientación promocional | Narración enfocada en beneficios y llamado a la acción |
+| Resume el modelo de negocio | Escena de 00:40 |
+| Muestra características y beneficios | Escenas de 01:00 a 01:55 |
+| Escenas de interacción con el producto | Grabaciones de pantalla de la app del conductor y del panel de administración |
+| Al menos una opinión por segmento objetivo | Testimonios de la escena de 02:10: conductor y administrador |
+| Pantalla inicial, música de fondo, branding | Escena de 00:00 y logo en todo el video |
+| Subido a Microsoft Stream y YouTube | URLs en la ficha |
+| Incrustado en el Landing Page | Sección [nombre de la sección] del Landing Page |
+
+
+[Screenshot Video About-the-Product](assets/img/VideoAboutProduct_screenshot.png)
