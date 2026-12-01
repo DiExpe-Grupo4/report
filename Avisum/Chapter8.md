@@ -1022,12 +1022,12 @@ El video About-the-Product presenta Avisum de forma promocional a dos públicos:
 
 | Campo | Detalle |
 |---|---|
-| Nombre del archivo | upc-pre-202610-1asi0732-[NRC]-[STARTUP]-about-the-product-sprint-[N].mp4 |
+| Nombre del archivo | upc-pre-202610-1asi0732-9097-UrbanGuard-about-the-product-sprint-TB2.mp4 |
 | Formato | .mp4 |
-| Duración | [mm:ss] (rango exigido: de 1 a 3 minutos) |
+| Duración | 02:45|
 | Público objetivo | Visitantes del Landing Page y usuarios de las aplicaciones |
 | Orientación | Promocional |
-| URL Microsoft Stream / OneDrive del docente | [Video About-the-Product - Avisum](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318001_upc_edu_pe/IQAIbYfvqzc5R4tuTk9vCMfGAXwk8z14KS-TpgzkomAuRl8?e=hJcMnm) |
+| URL Microsoft Stream / OneDrive del docente | [Video About-the-Product - Avisum](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241a995_upc_edu_pe/IQCRaj2lwpKQQplbANXYg1y0ATFW2YU_67QID8VHoOv8JvM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=G08amk) |
 
 
 **Pauta de secuencias**
@@ -1042,22 +1042,18 @@ El video About-the-Product presenta Avisum de forma promocional a dos públicos:
 | 01:15 | Característica 2: botón de pánico | Grabación de pantalla: el conductor inicia turno y pulsa el botón de pánico | "Ante un peligro, un solo botón abre un canal directo con la central, con ubicación, ruta y placa de la unidad, sin delatar al conductor." |
 | 01:35 | Característica 3: panel y mapa de flota | Panel de administración con alertas activas, mapa con buses y botón de resolver alerta | "La central ve toda la flota en un tablero: dónde está cada unidad, qué alertas hay y cuánto tarda la respuesta." |
 | 01:55 | Gestión de conductores | Formulario de alta de conductor y correo de bienvenida recibido | "Registrar a un conductor toma segundos: recibe su código de acceso por correo y está listo para su turno." |
-| 02:10 | Opiniones | Testimonio de un conductor y testimonio de un administrador o jefe de operaciones | [frases reales de las entrevistas de validación] |
 | 02:35 | Cierre | Logo, enlace a la página, llamado a la acción "Solicita una demo" | "Avisum. Cortamos la amenaza antes de que suba. Visítanos y pide tu demostración." |
 
 **Cumplimiento del enunciado**
 
 | Requisito del curso | Cómo se cumple |
 |---|---|
-| Duración de 1 a 3 minutos | [mm:ss] |
+| Duración de 1 a 3 minutos | 02:45 |
 | Orientación promocional | Narración enfocada en beneficios y llamado a la acción |
 | Resume el modelo de negocio | Escena de 00:40 |
 | Muestra características y beneficios | Escenas de 01:00 a 01:55 |
-| Escenas de interacción con el producto | Grabaciones de pantalla de la app del conductor y del panel de administración |
-| Al menos una opinión por segmento objetivo | Testimonios de la escena de 02:10: conductor y administrador |
 | Pantalla inicial, música de fondo, branding | Escena de 00:00 y logo en todo el video |
 | Subido a Microsoft Stream y YouTube | URLs en la ficha |
-| Incrustado en el Landing Page | Sección [nombre de la sección] del Landing Page |
+| Incrustado en el Landing Page | Sección Producto del Landing Page |
 
-
-[Screenshot Video About-the-Product](assets/img/VideoAboutProduct_screenshot.png)
+<img src="assets/img/VideoAboutProduct.png" alt="Video About-the-Product">
