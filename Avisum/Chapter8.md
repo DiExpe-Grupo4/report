@@ -1012,6 +1012,17 @@ Las observaciones cualitativas iniciales siguen respaldando las valoraciones de 
 
 Las 11 preguntas siguen abiertas. Las cuatro que cuentan con tarjeta experimental requieren observaciones obtenidas con sus protocolos. Las siete restantes requieren estudios adicionales según su prioridad, incluidas las hipótesis diferidas H-03 a H-07 y las preguntas exploratorias EQ-02 y EQ-03. Se revisará cada puntuación cuando exista evidencia que responda a la pregunta original y permita justificar qué criterio cambia.
 
+## 8.5. Continuous learning
+
+### 8.5.1. Shareback Session Artifacts: Learning Workflow
+
+**Figma (Prototipo):** El prototipo interactivo elaborado en Figma presenta las interfaces y funcionalidades planteadas a partir de las necesidades identificadas y las expectativas de los usuarios. Asimismo, permite visualizar las propuestas de diseño y evidencia el proceso de mejora continua mediante ajustes y modificaciones en los componentes visuales y funcionales realizados durante el desarrollo del proyecto.
+
+Link del figma: https://www.figma.com/design/hkNQv4AQLybXuQ5fOaVccv/Prototipo?node-id=0-1&p=f&t=oN4ReLJToTyjoTeG-0
+
+<img src="assets/img/figmaprototipo.png">
+
+
 ## 8.6. To-Be Software Platform Pre-launch
 
 ### 8.6.1. About-the-Product Intro Video
