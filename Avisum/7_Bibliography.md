@@ -3,8 +3,6 @@
 
 - Defensoría del Pueblo. (2022, 22 de diciembre). _Defensoría del Pueblo: cifra de accidentes de tránsito en 2022 alcanza niveles registrados antes de la pandemia._ https://www.gob.pe/institucion/defensoria/noticias/681902-defensoria-del-pueblo-cifra-de-accidentes-de-transito-en-2022-alcanza-niveles-registrados-antes-de-la-pandemia?utm_source=chatgpt.com
 
-## Referencias del TB2
-
 - Association for Computing Machinery. (2018). *ACM Code of Ethics and Professional Conduct*. [Documento oficial](https://www.acm.org/binaries/content/assets/about/acm-code-of-ethics-booklet.pdf).
 - Congreso de la República del Perú. (2011, 3 de julio). *Ley N.º 29733, Ley de Protección de Datos Personales*. [Texto oficial](https://www.gob.pe/institucion/congreso-de-la-republica/normas-legales/243470).
 - Kohavi, R., Crook, T., Longbotham, R., Frasca, B., Henne, R., Lavista Ferres, J., & Melamed, T. (2009, julio). *Online experimentation at Microsoft*. Microsoft Research. [Publicación](https://www.microsoft.com/en-us/research/publication/online-experimentation-at-microsoft/).

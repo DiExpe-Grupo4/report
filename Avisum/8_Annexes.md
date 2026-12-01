@@ -10,19 +10,6 @@ En esta sección se incluye, de forma progresiva, el título y el hipervínculo 
 | Trabajo Parcial (TP1) – Stage Review | upc-pre-202620-1asi0732-9097-UrbanGuard-video-TP1 | https://upcedupe-my.sharepoint.com/:f:/g/personal/u20241a995_upc_edu_pe/IgBrZBvLqiGgT5nGXB-pF8C-ATssqJFZThW09qPWpwIoSus?e=wMQD4I|
 | TB2 – Release Review | Exposición del proyecto Avisum | Pendiente de verificar el enlace de Microsoft Stream. Véase el [Anexo C](#anexo-c-material-audiovisual-y-entregables-del-tb2). |
 
-## Anexo B. Evidencias técnicas y de experimentación del TB2
-
-| Evidencia | Ubicación | Alcance |
-| --- | --- | --- |
-| Pruebas de sistema ST-07 y ST-09 | [Capítulo VI, sección 6.1.4](Chapter6.md#614-core-system-tests) | Envío y registro de una alerta en el entorno web. Carga del panel y visualización de alertas recientes en una prueba independiente. |
-| Entrevistas y auditoría de experiencia de usuario | [Capítulo VI](Chapter6.md) | Registro de entrevistas, evaluación heurística y observaciones de las auditorías. |
-| Monitoreo y alertas operativas | [Capítulo VII, sección 7.4](Chapter7.md#74-continuous-monitoring) | Componentes de monitoreo, alertamiento y notificación descritos en el informe. |
-| Sprint y evidencias de implementación | [Capítulo VIII, sección 8.3.3, revisión del TB2](https://github.com/DiExpe-Grupo4/report/blob/73a42987b9b361054e9d4228097c8c11f36a5a17/Avisum/Chapter8.md#833-pipeline-supported-experiment-driven-to-be-software-platform-lifecycle) | Sprint Backlog, landing, frontend web, aplicación móvil, backend y evidencias de colaboración. |
-| Entrevistas de validación *To-Be* | [Capítulo VIII, sección 8.3.4, revisión del TB2](https://github.com/DiExpe-Grupo4/report/blob/73a42987b9b361054e9d4228097c8c11f36a5a17/Avisum/Chapter8.md#834-to-be-validation-interviews) | Diseño y registro de entrevistas. Queda pendiente corroborar las etiquetas de segmento antes de atribuir testimonios. |
-| Análisis de resultados y backlog de preguntas | [Capítulo VIII, sección 8.4, revisión del TB2](https://github.com/DiExpe-Grupo4/report/blob/73a42987b9b361054e9d4228097c8c11f36a5a17/Avisum/Chapter8.md#84-experiment-aftermath--analysis) | Interpretación de las evidencias disponibles, registros faltantes y priorización provisional. |
-
-Para la sesión de aprendizaje compartido (sección 8.5.1 del enunciado), se propone consolidar un registro con fecha, pregunta experimental, evidencia, hallazgo, decisión e ítem del backlog. La fecha de la sesión y su acta quedan pendientes de incorporar.
-
 ## Anexo C. Material audiovisual y entregables del TB2
 
 | Entregable | Contenido y referencia | Estado del enlace o archivo |
@@ -36,6 +23,17 @@ Para la sesión de aprendizaje compartido (sección 8.5.1 del enunciado), se pro
 | Archivo complementario .zip | Videos, proyectos de software y documentos complementarios aplicables. | Pendiente registrar su ubicación y el contenido del paquete. |
 
 Las grabaciones de entrevistas y los archivos de participación individual se compartirán por los canales del curso con los permisos correspondientes.
+
+| Evidencia | Ubicación | Alcance |
+| --- | --- | --- |
+| Pruebas de sistema ST-07 y ST-09 | [Capítulo VI, sección 6.1.4](Chapter6.md#614-core-system-tests) | Envío y registro de una alerta en el entorno web. Carga del panel y visualización de alertas recientes en una prueba independiente. |
+| Entrevistas y auditoría de experiencia de usuario | [Capítulo VI](Chapter6.md) | Registro de entrevistas, evaluación heurística y observaciones de las auditorías. |
+| Monitoreo y alertas operativas | [Capítulo VII, sección 7.4](Chapter7.md#74-continuous-monitoring) | Componentes de monitoreo, alertamiento y notificación descritos en el informe. |
+| Sprint y evidencias de implementación | [Capítulo VIII, sección 8.3.3, revisión del TB2](https://github.com/DiExpe-Grupo4/report/blob/73a42987b9b361054e9d4228097c8c11f36a5a17/Avisum/Chapter8.md#833-pipeline-supported-experiment-driven-to-be-software-platform-lifecycle) | Sprint Backlog, landing, frontend web, aplicación móvil, backend y evidencias de colaboración. |
+| Entrevistas de validación *To-Be* | [Capítulo VIII, sección 8.3.4, revisión del TB2](https://github.com/DiExpe-Grupo4/report/blob/73a42987b9b361054e9d4228097c8c11f36a5a17/Avisum/Chapter8.md#834-to-be-validation-interviews) | Diseño y registro de entrevistas. Queda pendiente corroborar las etiquetas de segmento antes de atribuir testimonios. |
+| Análisis de resultados y backlog de preguntas | [Capítulo VIII, sección 8.4, revisión del TB2](https://github.com/DiExpe-Grupo4/report/blob/73a42987b9b361054e9d4228097c8c11f36a5a17/Avisum/Chapter8.md#84-experiment-aftermath--analysis) | Interpretación de las evidencias disponibles, registros faltantes y priorización provisional. |
+
+Para la sesión de aprendizaje compartido (sección 8.5.1 del enunciado), se propone consolidar un registro con fecha, pregunta experimental, evidencia, hallazgo, decisión e ítem del backlog. La fecha de la sesión y su acta quedan pendientes de incorporar.
 
 ## Anexo F. Matriz de Evaluación Ética y de Impacto
 
