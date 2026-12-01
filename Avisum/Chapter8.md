@@ -1056,5 +1056,4 @@ El video About-the-Product presenta Avisum de forma promocional a dos públicos:
 | Subido a Microsoft Stream y YouTube | URLs en la ficha |
 | Incrustado en el Landing Page | Sección Producto del Landing Page |
 
-
-[Screenshot Video About-the-Product](assets/img/VideoAboutProduct.png)
+<img src="assets/img/VideoAboutProduct.png" alt="Video About-the-Product">
