@@ -747,19 +747,25 @@ _Figura. Backend y documentación OpenAPI durante la Experimentación - Elaborac
 
 Esta sección muestra cómo se desarrolló el trabajo del equipo durante la Experimentación, con los analíticos de GitHub del Hito 3 y su interpretación.
 
-![Insights GitHub - Hito 3](assets/img/report_insight_hito3.png)
+<p align="center">
+  <img src="assets/img/report_insight_hito3_v2.png" alt="Insights GitHub - Hito 3" width="700">
+</p>
 
 _Figura. Contribuciones al repositorio del informe en el Hito 3 - Elaboración propia._
 
-![Network - Hito 3](assets/img/Network_3Avissum.png)
+<p align="center">
+  <img src="assets/img/Network_3Avissum_recorte.png" alt="Network graph - Hito 3" width="800">
+</p>
 
-_Figura. Network del repositorio en el Hito 3 - Elaboración propia._
+_Figura. Network graph del repositorio en el Hito 3: ramas por capítulo integradas en `develop` y `main` - Elaboración propia._
 
 **Interpretación:**
 
-Entre el 10 de octubre y el 7 de noviembre de 2026, el repositorio del informe registra 17 commits en `main`, sin contar los de merge, repartidos entre cuatro colaboradores: CarlosBlancas969 con 6 commits (127 líneas agregadas y 18 eliminadas), MarlonLasarte con 5 (218 y 12), AbigailRV con 3 (98 y 62) y Lopescamos con 3 (790 y 3). La actividad se concentra en la semana del 9 de noviembre, que corresponde al cierre de los capítulos VII y VIII, y hay un commit aislado al inicio del período.
+Entre el 29 de agosto y el 28 de noviembre de 2026, el repositorio del informe acumula 124 commits en `main`, sin contar los de merge, repartidos entre cinco colaboradores: MarlonLasarte con 41 commits (1562 líneas agregadas y 617 eliminadas), AbigailRV con 30 (2497 y 2058), borisalvaradomillanPE con 30 (898 y 137), CarlosBlancas969 con 18 (568 y 33) y Lopescamos con 5 (840 y 19). Los aportes se distribuyen de forma equilibrada: ningún integrante concentra más de un tercio de los commits y todos participan en el informe.
 
-La captura cubre hasta el 7 de noviembre, por lo que no incluye los aportes posteriores de los demás integrantes. Entre ellos están la sección 8.2 del 12 de noviembre, la edición de 8.3 del 11 de noviembre y el merge del PR #1 de `Capitulo8` del 29 de noviembre. El trabajo se coordinó con ramas por capítulo (`Capitulo6`, `Capitulo7`, `Capitulo8`) integradas en `develop` y luego en `main`.
+La actividad se concentra en tres momentos: la semana del 7 de septiembre, con el pico más alto (más de 60 contribuciones), que corresponde a la elaboración de los primeros capítulos; la semana del 5 de octubre, con el avance de los capítulos V a VII; y la primera semana de noviembre, con el cierre de los capítulos VI, VII y VIII. El trabajo se coordinó con ramas por capítulo (`Capitulo6`, `Capitulo7`, `Capitulo8`) integradas en `develop` y luego en `main`, como se observa en el Network graph.
+
+El número de commits no mide por sí solo el esfuerzo: Lopescamos, por ejemplo, tiene pocos commits pero con muchas líneas agregadas, porque subió secciones completas del capítulo de experimentos. Estos analíticos corresponden al repositorio del informe; el trabajo sobre el código de la aplicación web, la aplicación móvil y el backend se registra en sus propios repositorios.
 
 ### 8.3.4. To-Be Validation Interviews
 
