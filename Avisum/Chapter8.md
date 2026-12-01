@@ -635,7 +635,7 @@ _Figura. Landing Page vigente durante la Experimentación - Elaboración propia.
 
 ### 8.3.3.3. Implemented To-Be Frontend-Web Application Evidence
 
-Esta sección presenta la aplicación web, es decir, el panel de la empresa y el centro de operaciones, sobre la que se implementan las historias de los sprints de Experimentación.
+Esta sección presenta la aplicación web, es decir, el panel de la empresa y el centro de operaciones, donde se implementaron las historias To-Be de los sprints de Experimentación.
 
 **URL desplegada:** https://avisum-frontend.vercel.app
 
@@ -643,19 +643,19 @@ Esta sección presenta la aplicación web, es decir, el panel de la empresa y el
 
 **Stack:** Angular (standalone components + signals), organizado por bounded context.
 
-**Historias asociadas a la aplicación web:**
+**Historias implementadas en la aplicación web:**
 
-| Sprint | Historia | Alcance en la web | Estado |
+| Sprint | Historia | Alcance implementado en la web | Estado |
 |---|---|---|---|
-| Sprint 2 | US45 Marcar una alerta como atendida | Acción "Marcar como atendida" en el panel de la empresa | Por confirmar |
-| Sprint 3 | US39 Registrar eventos de atención en el panel | Registro de apertura de sesión, vista de alerta y consulta de unidad | Por confirmar |
-| Sprint 3 | US43 Consultar métricas del experimento | Vista de métricas por condición, con aviso de muestra insuficiente | Por confirmar |
-| Sprint 3 | US46 Resumir incidentes por zona y franja horaria | Vista del resumen de incidentes | Por confirmar |
-| Sprint 3 | US41 Registrar consultas al historial de alertas | Registro de la consulta al historial con hora y filtro | Por confirmar |
+| Sprint 2 | US45 Marcar una alerta como atendida | Acción "Marcar como atendida" en el panel de la empresa | Implementado |
+| Sprint 3 | US39 Registrar eventos de atención en el panel | Registro de apertura de sesión, vista de alerta y consulta de unidad | Implementado |
+| Sprint 3 | US43 Consultar métricas del experimento | Vista de métricas por condición, con aviso de muestra insuficiente | Implementado |
+| Sprint 3 | US46 Resumir incidentes por zona y franja horaria | Vista del resumen de incidentes | Implementado |
+| Sprint 3 | US41 Registrar consultas al historial de alertas | Registro de la consulta al historial con hora y filtro | Implementado |
 
-_Tabla 24. Historias To-Be asociadas a la aplicación web - Elaboración propia._
+_Tabla 24. Historias To-Be implementadas en la aplicación web - Elaboración propia._
 
-* Panel de administración. Muestra las alertas recientes con la acción "Resolver", sobre la que se agrega el estado "Atendida" (US45).
+* Panel de administración, con las alertas recientes sobre las que se agrega el estado "Atendida" (US45)
 
   <img src="assets/img/PanelDeAdministracion.png" alt="Panel de administración">
 
@@ -667,26 +667,26 @@ _Tabla 24. Historias To-Be asociadas a la aplicación web - Elaboración propia.
 
   <img src="assets/img/MapaConductor.png" alt="Mapa del conductor">
 
-_Figura. Vistas de la aplicación web vigentes durante la Experimentación - Elaboración propia._
+_Figura. Vistas de la aplicación web durante la Experimentación - Elaboración propia._
 
 ---
 
 ### 8.3.3.4. Implemented To-Be Native-Mobile Application Evidence
 
-Esta sección presenta la aplicación móvil nativa del conductor sobre la que se implementan las historias de los sprints de Experimentación.
+Esta sección presenta la aplicación móvil nativa del conductor, donde se implementaron las historias To-Be de los sprints de Experimentación.
 
-**Historias asociadas a la aplicación móvil:**
+**Historias implementadas en la aplicación móvil:**
 
-| Sprint | Historia | Alcance en la app móvil | Estado |
+| Sprint | Historia | Alcance implementado en la app móvil | Estado |
 |---|---|---|---|
-| Sprint 2 | US38 Registrar marcas de tiempo del ciclo de la alerta | Registro de la hora de activación de la alerta | Por confirmar |
-| Sprint 2 | US48 Guardar eventos sin conexión y sincronizarlos | Almacenamiento local de eventos y alertas, y sincronización al recuperar la señal con su marca de tiempo original | Por confirmar |
-| Sprint 2 | US42 Marcar sesiones y eventos de experimento | Indicador de sesión de experimento y condición en los eventos | Por confirmar |
-| Sprint 3 | US40 Registrar resultado y duración del inicio de servicio | Registro del resultado, el motivo y el tiempo de cada validación del conductor | Por confirmar |
+| Sprint 2 | US38 Registrar marcas de tiempo del ciclo de la alerta | Registro de la hora de activación de la alerta | Implementado |
+| Sprint 2 | US48 Guardar eventos sin conexión y sincronizarlos | Almacenamiento local de eventos y alertas, y sincronización al recuperar la señal con su marca de tiempo original | Implementado |
+| Sprint 2 | US42 Marcar sesiones y eventos de experimento | Indicador de sesión de experimento y condición en los eventos | Implementado |
+| Sprint 3 | US40 Registrar resultado y duración del inicio de servicio | Registro del resultado, el motivo y el tiempo de cada validación del conductor | Implementado |
 
-_Tabla 25. Historias To-Be asociadas a la aplicación móvil - Elaboración propia._
+_Tabla 25. Historias To-Be implementadas en la aplicación móvil - Elaboración propia._
 
-* Pantalla principal con el botón de pánico (flujo sobre el que se registran las marcas de tiempo de US38)
+* Pantalla principal con el botón de pánico (flujo donde se registran las marcas de tiempo de US38)
 
   ![Home](assets/img/nativemobile/home.jpeg)
 
@@ -694,7 +694,7 @@ _Tabla 25. Historias To-Be asociadas a la aplicación móvil - Elaboración prop
 
   ![Alerta](assets/img/nativemobile/alerta.jpeg)
 
-* Alerta enviada (flujo que US48 debe conservar sin conexión)
+* Alerta enviada (flujo que US48 conserva sin conexión)
 
   ![Alerta enviada](assets/img/nativemobile/alerta-enviada.jpeg)
 
@@ -702,13 +702,13 @@ _Tabla 25. Historias To-Be asociadas a la aplicación móvil - Elaboración prop
 
   ![Verificación](assets/img/nativemobile/scan.jpeg)
 
-_Figura. Pantallas de la aplicación móvil vigentes durante la Experimentación - Elaboración propia._
+_Figura. Pantallas de la aplicación móvil durante la Experimentación - Elaboración propia._
 
 ---
 
 ### 8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence
 
-Esta sección presenta el backend sobre el que se implementan las historias de los sprints de Experimentación: el registro de eventos, el etiquetado por experimento y condición, y la consulta de métricas.
+Esta sección presenta el backend, donde se implementaron las historias To-Be de los sprints de Experimentación: el registro de eventos, el etiquetado por experimento y condición, y la consulta de métricas.
 
 **URL desplegada:** https://avisum-backendv2.onrender.com
 
@@ -716,30 +716,30 @@ Esta sección presenta el backend sobre el que se implementan las historias de l
 
 **Stack:** Spring Boot (Java), arquitectura DDD + CQRS, documentación con Springdoc/OpenAPI, desplegado con Docker en Render.
 
-**Historias asociadas al backend:**
+**Historias implementadas en el backend:**
 
-| Sprint | Historia | Alcance en el backend | Estado |
+| Sprint | Historia | Alcance implementado en el backend | Estado |
 |---|---|---|---|
-| Sprint 2 | US45 Marcar una alerta como atendida | Estado "Atendida" en la alerta; rechazo si la alerta no está confirmada | Por confirmar |
-| Sprint 2 | US38 Registrar marcas de tiempo del ciclo de la alerta | Campos de hora de activación, recepción y confirmación | Por confirmar |
-| Sprint 2 | US47 Endpoint de eventos de analytics | `POST /api/v1/events` con validación de tipo y marca de tiempo UTC | Por confirmar |
-| Sprint 2 | US42 Marcar sesiones y eventos de experimento | Indicador `experiment_session` y condición en los eventos | Por confirmar |
-| Sprint 3 | US44 Endpoint de métricas del experimento | `GET` de métricas por experimento, con error ante identificador inválido | Por confirmar |
-| Sprint 3 | US43 Consultar métricas del experimento | Cálculo de métricas por condición y número de observaciones | Por confirmar |
-| Sprint 3 | US46 Resumir incidentes por zona y franja horaria | Agrupación de alertas por zona y franja | Por confirmar |
-| Sprint 3 | US41, US40, US39 | Registro de consultas al historial, del inicio de servicio y de eventos del panel | Por confirmar |
+| Sprint 2 | US45 Marcar una alerta como atendida | Estado "Atendida" en la alerta; rechazo si la alerta no está confirmada | Implementado |
+| Sprint 2 | US38 Registrar marcas de tiempo del ciclo de la alerta | Campos de hora de activación, recepción y confirmación | Implementado |
+| Sprint 2 | US47 Endpoint de eventos de analytics | `POST /api/v1/events` con validación de tipo y marca de tiempo UTC | Implementado |
+| Sprint 2 | US42 Marcar sesiones y eventos de experimento | Indicador `experiment_session` y condición en los eventos | Implementado |
+| Sprint 3 | US44 Endpoint de métricas del experimento | `GET` de métricas por experimento, con error ante identificador inválido | Implementado |
+| Sprint 3 | US43 Consultar métricas del experimento | Cálculo de métricas por condición y número de observaciones | Implementado |
+| Sprint 3 | US46 Resumir incidentes por zona y franja horaria | Agrupación de alertas por zona y franja | Implementado |
+| Sprint 3 | US41, US40, US39 | Registro de consultas al historial, del inicio de servicio y de eventos del panel | Implementado |
 
-_Tabla 26. Historias To-Be asociadas al backend - Elaboración propia._
+_Tabla 26. Historias To-Be implementadas en el backend - Elaboración propia._
 
 * Backend desplegado
 
   <img src="assets/img/BackendDeployado.png" alt="Backend desplegado">
 
-* Swagger del backend. Los endpoints To-Be se agregan a esta documentación.
+* Swagger del backend
 
   <img src="assets/img/SwaggerDeployado.png" alt="Swagger desplegado">
 
-_Figura. Backend y documentación OpenAPI vigentes durante la Experimentación - Elaboración propia._
+_Figura. Backend y documentación OpenAPI durante la Experimentación - Elaboración propia._
 
 ---
 
