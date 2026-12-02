@@ -381,6 +381,17 @@ Las condiciones definen el entorno bajo el cual se ejecuta cada experimento para
 - Confidencialidad explicada al inicio y grabación solo con consentimiento explícito.
 - Al menos una conductora mujer en la muestra.
 
+**Ambiente Experimental (resumen consolidado).** La siguiente tabla reúne, en un solo lugar, el entorno técnico y físico ya descrito arriba para cada estudio, para no tener que recorrer los cuatro bloques por separado.
+
+| Experimento | Tipo de ambiente | Elementos del ambiente |
+|---|---|---|
+| EX-01 | Entrevista (sin sistema) | Oficina o lugar elegido por la empresa; entrevistador neutro; sin mostrar el prototipo de Avisum para no sesgar las respuestas. |
+| EX-02 | Campo, sistema real desplegado | Vehículo en movimiento en recorrido urbano (≥ 20 min); 3 condiciones de red (4G estable, 4G débil, pérdida con recuperación); backend activo y backend en arranque en frío; sesión diurna y nocturna por condición. |
+| EX-03 | Laboratorio ligero, prototipo real | Vehículo detenido y apagado (por seguridad); celular en el soporte habitual; observador en el asiento de copiloto; 3 intentos por conductor con iluminación decreciente (normal → reducida → nocturna). |
+| EX-04 | Entrevista (sin sistema) | Lugar elegido por el conductor para su comodidad; escenarios hipotéticos en orden fijo; confidencialidad explicada antes de empezar; grabación solo con consentimiento explícito. |
+
+_Tabla 14.1. Ambiente experimental consolidado por estudio - Elaboración propia._
+
 _Tabla 14. Condiciones por experimento - Elaboración propia._
 
 ---
@@ -868,7 +879,7 @@ Landing Page y Panel Administrativo Web (Dashboard SafeBus).
 
 #### 8.3.4.2. Registro de Entrevistas
 
-**User Persona del Segmento Objetivo 1: Personas con plantas en casa**
+**User Persona del Segmento Objetivo 1: Conductores (Operarios de transporte público)**
 
 - **Nombres y apellidos:** **PABLO CHACOT** 
 - **Género:** Masculino
@@ -898,7 +909,7 @@ Landing Page y Panel Administrativo Web (Dashboard SafeBus).
 - **Inicio:** 0:00
 - **Duración:** 4:05 min
 - **URL:** [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231c197_upc_edu_pe/IQBAPbPzZ9LaRLTMuplI1HgtAb3jY5Yyp_9oBWWvl_uLqoI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Nlzd3P](https://youtu.be/9hNV2Dpi0Bg)
-- **Resumen:** Andre entiende la aplicación sin dificultad y siente que todo está ordenado y fácil de navegar. A lo largo de la demostración comenta que los procesos ingresar, ver el dashboard, registrar rutas, crear sensores y dispositivos le resultan claros y nada confusos. Le parece especialmente útil que la app permita vincular sensores y mostrar alertas, porque lo ve como algo realmente práctico para cuidar mejor las rutas. En general, transmite una impresión positiva: considera que la herramienta funciona bien, es intuitiva y podría ser utilizada sin problemas por cualquier transportista. 
+- **Resumen:** Vanessa entiende la aplicación sin dificultad y siente que todo está ordenado y fácil de navegar. A lo largo de la demostración comenta que los procesos ingresar, ver el dashboard, registrar rutas, crear sensores y dispositivos le resultan claros y nada confusos. Le parece especialmente útil que la app permita vincular sensores y mostrar alertas, porque lo ve como algo realmente práctico para cuidar mejor las rutas. En general, transmite una impresión positiva: considera que la herramienta funciona bien, es intuitiva y podría ser utilizada sin problemas por cualquier transportista. 
 
 
 
@@ -986,6 +997,29 @@ El estudio exploratorio prevé entrevistar de forma confidencial a seis conducto
 
 **Interpretación general.** La prueba funcional aporta evidencia sobre el envío y el registro de una alerta en la aplicación web desplegada. Las entrevistas de exploración explican por qué es necesario investigar los tiempos de respuesta y la discreción del botón. Sigue pendiente establecer si la alerta supera a la llamada en rapidez y fiabilidad, si se puede activar sin ser detectada, por qué se evitaría su uso en cada escenario y si Avisum reduce el tiempo de respuesta ante incidentes. H-01 y H-02 carecen de observaciones suficientes para una decisión estadística. Las acciones previstas en la tabla 17 se evaluarán cuando se pueda contrastar cada resultado con su umbral. La prioridad inmediata es recuperar los registros de cada caso e intento de los protocolos ya definidos.
 
+**Main Decision (resumen por hipótesis).** La siguiente tabla reúne, en una sola fila por hipótesis, el estado de decisión que resulta de todo lo discutido arriba. Ninguna hipótesis llega a "Rechazada" ni a "No rechazada" porque, como se explicó, falta el registro de campo; se usa "Pendiente" para distinguir eso de un resultado negativo.
+
+| Hipótesis | Pregunta | Experimento | Resultado obtenido con la evidencia actual | Main Decision |
+|---|---|---|---|---|
+| H-01 | BQ-02 | EX-02 | ST-07/ST-09 confirman que el envío y el registro de una alerta funcionan en el entorno desplegado; no hay eventos de latencia ni de entrega por condición de red. | **Pendiente.** No se puede rechazar ni dejar de rechazar H0; faltan las 90 alertas y las 10 llamadas de control. |
+| H-02 | BQ-01 | EX-03 | Solo hay una captura de la pantalla de confirmación y testimonios cualitativos sobre la necesidad de discreción. | **Pendiente.** Faltan las fichas de observador con tiempo, toques y detección por conductor. |
+| H-03 | BQ-03 | Diferido | Capturas del panel y comentarios favorables de las entrevistas de validación. | **No evaluada.** El experimento de esta hipótesis no se ha diseñado en detalle (Tabla 9, puesto 5). |
+| H-04 | BQ-04 | Diferido | El costo aparece como barrera mencionada en las entrevistas iniciales (2.2.2). | **No evaluada.** Falta ejecutar la demo con las 5 empresas y registrar su respuesta directa. |
+| H-05 | BQ-05 | Diferido | El flujo de verificación está implementado y documentado (8.3). | **No evaluada.** Falta cronometrar el tiempo real de verificación por conductor. |
+| H-06 | BQ-06 | Diferido | El sensor y el registro de conteo están implementados. | **No evaluada.** Falta el conteo manual de referencia emparejado con el del sensor. |
+| H-07 | BQ-07 | Diferido | Las pantallas de seguimiento existen; hay comentarios generales en las validaciones. | **No evaluada.** Falta la puntuación Likert por conductor tras conocer la función. |
+| EQ-01 | — (exploratoria) | EX-01 | Testimonios de empresas sobre demoras y dependencia de la llamada telefónica. | **Sin cerrar.** Faltan las cronologías con hora del hecho, aviso y primera acción para fijar la línea base de BM-01. |
+| EQ-04 | — (exploratoria) | EX-04 | Impresiones favorables del producto en las validaciones, sin detalle por escenario. | **Sin cerrar.** Faltan las entrevistas codificadas por escenario y la comprobación de saturación temática. |
+
+_Tabla 27.1. Main Decision consolidada por hipótesis - Elaboración propia._
+
+**Threats to Validity (amenazas a la validez).**
+
+- **Validez interna.** En EX-03 el propio observador juzga si detectó o no la activación, lo que introduce un sesgo de evaluador; no se definió un segundo observador ciego para contrastar el juicio. En EX-01 y EX-04 el mismo entrevistador aplica el guion a todas las empresas/conductores, lo que puede introducir un estilo de pregunta consistente pero también un sesgo de un solo investigador.
+- **Validez externa.** EX-03 se ejecuta con el vehículo detenido y apagado; el resultado no necesariamente se sostiene con el vehículo en movimiento, que es la condición real de riesgo. La muestra completa del capítulo (5 conductores, 5 empresas) proviene solo de Lima y Callao (Tabla 2, #2), por lo que no representa a conductores o empresas de otras regiones del país. En EX-02, un "conductor simulado" pulsando el botón en un escenario controlado no reproduce el estado de estrés de una emergencia real, lo que puede optimizar artificialmente el tiempo de activación y de reacción.
+- **Validez de constructo.** La "percepción de discreción" (EX-03) y "qué tan probable sería usar la app" (8.3.4.1) se miden con una escala Likert autoreportada, que puede no corresponder al comportamiento real bajo amenaza. La prueba funcional ST-07/ST-09 valida que el sistema registra una alerta, pero no es un constructo equivalente a "la alerta es más rápida y confiable que una llamada" (H-01), que exige latencia y tasa de entrega, no solo funcionamiento.
+- **Validez de conclusión.** Con cero observaciones de campo recogidas para EX-02 y EX-03, cualquier prueba estadística (Wilcoxon, Mann-Whitney, Clopper-Pearson, sección 8.2.7) no tiene datos sobre los cuales aplicarse; el tamaño de muestra planeado para EX-03 (5 conductores) es, además, pequeño para generalizar incluso si se recolectara, como ya advierte la Tabla 15 ("los intentos de un mismo conductor no son independientes").
+
 ### 8.4.2. Re-scored and Re-prioritized Question Backlog
 
 Esta revisión incluye las 11 preguntas del backlog original (tabla 9 de la sección 8.1.4) y conserva la formulación completa de la sección 8.1.3. Los cuatro criterios conservan su escala de 1 a 5. C es la confianza en la respuesta (1 indica la menor confianza), R es el riesgo de que la creencia sea falsa, I es el impacto de la respuesta en el producto o el negocio e In es el interés del equipo. La puntuación se calcula como **(6 − C) + R + I + In**, con un máximo de 20. En caso de empate tiene prioridad la pregunta con mayor riesgo.
@@ -1012,6 +1046,16 @@ Las observaciones cualitativas iniciales siguen respaldando las valoraciones de 
 
 Las 11 preguntas siguen abiertas. Las cuatro que cuentan con tarjeta experimental requieren observaciones obtenidas con sus protocolos. Las siete restantes requieren estudios adicionales según su prioridad, incluidas las hipótesis diferidas H-03 a H-07 y las preguntas exploratorias EQ-02 y EQ-03. Se revisará cada puntuación cuando exista evidencia que responda a la pregunta original y permita justificar qué criterio cambia.
 
+### 8.4.3. Conclusions (Capítulo 8)
+
+Estas conclusiones son específicas de la fase de Experimentación (no reemplazan las conclusiones generales del proyecto, que están en el capítulo de Conclusiones del informe).
+
+- **Ninguna de las 7 hipótesis de experimento (H-01 a H-07) fue rechazada ni confirmada.** Las cuatro con tarjeta propia (H-01, H-02 y, de forma indirecta, las exploratorias EQ-01/EQ-04) carecen de los registros de campo necesarios; las tres diferidas (H-03, H-05, H-06, H-07 — más H-04) ni siquiera tienen un experimento ejecutado todavía.
+- **La infraestructura para medir ya existe, pero no se usó en campo.** El plan de tracking (8.2.8), el etiquetado `experiment_session` (8.3) y el endpoint de métricas (US44) están implementados; lo que falta es correr los protocolos de las tarjetas EX-01 a EX-04 con participantes reales y capturar esos eventos.
+- **La prioridad no cambia.** BQ-02 (H-01) sigue en el primer lugar del backlog (Tabla 29) porque sostiene el Business Outcome principal (reducir el tiempo de respuesta); EX-01 debe completarse primero para dar la línea base que hace comparable ese resultado.
+- **El riesgo más alto de validez es EX-03**, por el tamaño de muestra pequeño y por probarse con el vehículo detenido, una condición más favorable que la real.
+- **Próximo paso inmediato:** ejecutar EX-01 y EX-04 (no requieren construir nada) en paralelo, seguidos de EX-02 y EX-03, y completar la Tabla 27.1 con resultados reales en la siguiente iteración del informe.
+
 ## 8.5. Continuous learning
 
 ### 8.5.1. Shareback Session Artifacts: Learning Workflow
@@ -1033,7 +1077,7 @@ El video About-the-Product presenta Avisum de forma promocional a dos públicos:
 
 | Campo | Detalle |
 |---|---|
-| Nombre del archivo | upc-pre-202610-1asi0732-9097-UrbanGuard-about-the-product-sprint-TB2.mp4 |
+| Nombre del archivo | upc-pre-202610-1asi0732-9097-Avisum-about-the-product-sprint-TB2.mp4 |
 | Formato | .mp4 |
 | Duración | 02:45|
 | Público objetivo | Visitantes del Landing Page y usuarios de las aplicaciones |
