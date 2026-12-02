@@ -248,6 +248,120 @@ _Tarjeta EX-03. Activación discreta de la alerta - Elaboración propia._
 
 _Tarjeta EX-04. Cuándo no usaría el botón - Elaboración propia._
 
+**Tarjeta EX-05 · BQ-03 · Decisión de la central ante una alerta**
+
+| EX-05 · Lado frontal | |
+|---|---|
+| **Pregunta** | ¿La central puede ver, entender y decidir ante una alerta a tiempo? |
+| **Por qué** | Una alerta recibida sin nadie que actúe no reduce el riesgo. Hoy asumimos que siempre hay alguien disponible y con autoridad para decidir, incluso de noche. |
+| **Hipótesis** | Creemos que un operador de la central puede ver, interpretar y tomar una primera decisión ante una alerta en el panel en 2 minutos o menos desde su llegada. Sabremos que es cierto si al menos 4 de cada 5 operadores lo logran sin haber recibido más de 10 minutos de entrenamiento. |
+| **Qué (Simplest Useful Thing)** | Prueba de usabilidad con el panel actual: se envía una alerta simulada desde la app y se cronometra al operador desde que aparece hasta su primera acción. No se explica el panel más de 10 minutos antes. |
+
+
+| EX-05 · Lado posterior | |
+|---|---|
+| **Medidas** | - Segundos desde la llegada de la alerta hasta la primera acción (PM-06)</br>- Si el operador entendió qué unidad, dónde y qué pasó (sí/no)</br>- Minutos de entrenamiento previo recibido</br>- Quién decide la acción en la empresa y si hay alguien de turno de noche |
+| **Condiciones** | - Panel desplegado, alerta simulada con una unidad de prueba</br>- Operadores de empresas de Lima y Callao con 3 o más unidades</br>- Una alerta en horario de oficina y otra en horario nocturno, si la empresa tiene turno de noche |
+| **Escala** | 5 operadores (de las empresas ya entrevistadas más nuevas), 2 alertas cada uno, 10 alertas. Duración estimada: 2 a 3 días, después de EX-01. |
+
+
+_Tarjeta EX-05. Decisión de la central ante una alerta - Elaboración propia._
+
+**Tarjeta EX-06 · EQ-02 · Dispositivos y cobertura de los conductores**
+
+| EX-06 · Lado frontal | |
+|---|---|
+| **Pregunta** | ¿Qué dispositivos y qué cobertura de datos móviles tienen los conductores en sus rutas? |
+| **Por qué** | La alerta depende de datos móviles. Si hay tramos sin señal en las zonas donde más se necesita, el sistema falla justo ahí. Además, define las condiciones de red de EX-02. |
+| **Hipótesis** | No aplica (pregunta exploratoria). |
+| **Qué (Simplest Useful Thing)** | Encuesta corta de 5 minutos sobre el celular y el plan de datos, más un recorrido de la ruta con una app de medición de señal para marcar los tramos sin cobertura. No requiere construir nada. |
+
+
+| EX-06 · Lado posterior | |
+|---|---|
+| **Medidas** | - Modelo de celular, sistema operativo y versión</br>- Operador y tipo de plan de datos</br>- Tramos de la ruta sin señal o con señal débil (ubicación y duración)</br>- Si el conductor usa datos propios o de la empresa |
+| **Condiciones** | - Rutas reales de Lima y Callao, en turno de operación</br>- Al menos una ruta con zonas conocidas de baja señal</br>- Recorrido como pasajero o con la unidad en marcha, sin operar el celular al conducir |
+| **Escala** | 6 conductores (los 3 ya entrevistados más 3 nuevos) y 3 rutas. Duración estimada: 1 semana, en paralelo con EX-01. |
+
+
+_Tarjeta EX-06. Dispositivos y cobertura de los conductores - Elaboración propia._
+
+**Tarjeta EX-07 · BQ-06 · Precisión del sensor de pasajeros**
+
+| EX-07 · Lado frontal | |
+|---|---|
+| **Pregunta** | ¿El sensor cuenta pasajeros con una precisión aceptable en ruta? |
+| **Por qué** | El conteo es una pieza técnica con riesgo de hardware y apoya la gestión de emergencias. Hoy no sabemos cómo se comporta en hora punta con subidas y bajadas simultáneas. |
+| **Hipótesis** | Creemos que el sensor cuenta pasajeros con una precisión de 90 % o más en condiciones reales de ruta. Sabremos que es cierto si se alcanza ese nivel en al menos el 80 % de las mediciones. |
+| **Qué (Simplest Useful Thing)** | Recorrido de prueba con el sensor instalado en una unidad y una persona que cuenta pasajeros a mano en cada parada, como referencia. |
+
+
+| EX-07 · Lado posterior | |
+|---|---|
+| **Medidas** | - Conteo del sensor y conteo manual por parada (`passenger_count_updated`)</br>- Precisión por medición: (1 − \|sensor − manual\| / manual) × 100 (PM-05)</br>- Porcentaje de mediciones con precisión de 90 % o más</br>- Situaciones con mayor error (puerta llena, subidas simultáneas) |
+| **Condiciones** | - Recorridos reales, uno en hora punta y otro fuera de ella</br>- Mismo punto de instalación del sensor en todas las mediciones</br>- Contador manual que no ve la pantalla del sensor |
+| **Escala** | 3 recorridos y al menos 30 mediciones (paradas). Duración estimada: 2 a 3 días, cuando el sensor esté instalado en una unidad. |
+
+
+_Tarjeta EX-07. Precisión del sensor de pasajeros - Elaboración propia._
+
+**Tarjeta EX-08 · BQ-04 · Disposición de pago de S/ 99 por unidad**
+
+| EX-08 · Lado frontal | |
+|---|---|
+| **Pregunta** | ¿Las empresas pagarían S/ 99 por unidad al mes? |
+| **Por qué** | Sostiene el modelo de ingresos y la decisión de compra. Hoy el precio no se ha contrastado con ninguna empresa. |
+| **Hipótesis** | Creemos que al menos 3 de cada 5 empresas con 3 o más unidades declaran disposición a pagar S/ 99 por unidad al mes tras ver el sistema en funcionamiento. Sabremos que es cierto si 3 de 5 lo confirman después de la demostración. |
+| **Qué (Simplest Useful Thing)** | Demostración de 10 minutos del sistema desplegado, seguida de una entrevista corta sobre el precio. No requiere construir nada. |
+
+
+| EX-08 · Lado posterior | |
+|---|---|
+| **Medidas** | - Disposición a pagar S/ 99 por unidad al mes (sí/no)</br>- Precio máximo que consideraría razonable</br>- Quién decide la compra y con qué presupuesto (EQ-03)</br>- Qué incluiría o quitaría del servicio |
+| **Condiciones** | - Empresas de Lima y Callao con 3 o más unidades</br>- Se muestra primero el sistema y después se pregunta el precio, sin sugerir la respuesta</br>- Es disposición declarada, no un pago real: se registra así en el análisis |
+| **Escala** | 5 empresas (las 3 ya entrevistadas más 2 nuevas). Duración estimada: 1 semana, después de EX-01. |
+
+
+_Tarjeta EX-08. Disposición de pago de S/ 99 por unidad - Elaboración propia._
+
+**Tarjeta EX-09 · BQ-07 · Protección o vigilancia**
+
+| EX-09 · Lado frontal | |
+|---|---|
+| **Pregunta** | ¿Los conductores perciben el seguimiento de ubicación como protección y no como vigilancia? |
+| **Por qué** | Si el conductor siente que lo vigilan, puede rechazar o evitar la aplicación, y eso frenaría la adopción. |
+| **Hipótesis** | Creemos que al menos 4 de cada 5 conductores perciben el seguimiento como una medida de protección. Sabremos que es cierto si 4 de 5 puntúan con 4 o 5 la afirmación "Me siento protegido, no vigilado". |
+| **Qué (Simplest Useful Thing)** | Entrevista individual de 15 minutos: se muestra la funcionalidad de seguimiento en la app y se pide puntuar la afirmación de 1 a 5, con una pregunta abierta de por qué. |
+
+
+| EX-09 · Lado posterior | |
+|---|---|
+| **Medidas** | - Puntaje de 1 a 5 en "Me siento protegido, no vigilado"</br>- Motivo de la respuesta (pregunta abierta)</br>- Situaciones en las que el seguimiento le incomodaría</br>- Qué control o límite pediría (por ejemplo, ver solo durante el turno) |
+| **Condiciones** | - Entrevista individual, con confidencialidad y sin presencia de la empresa</br>- Conductores de distintas rutas y turnos, incluyendo al menos una mujer</br>- Se realiza después de EX-04, para no condicionar sus respuestas sobre el uso del botón |
+| **Escala** | 5 conductores (los 3 ya entrevistados más 2 nuevos). Duración estimada: 2 a 3 días. |
+
+
+_Tarjeta EX-09. Protección o vigilancia - Elaboración propia._
+
+**Tarjeta EX-10 · BQ-05 · Tiempo de verificación de identidad**
+
+| EX-10 · Lado frontal | |
+|---|---|
+| **Pregunta** | ¿La verificación de identidad retrasa el inicio de la jornada? |
+| **Por qué** | La fricción al arrancar la jornada podría llevar a los conductores a evitar el sistema. |
+| **Hipótesis** | Creemos que la verificación no agrega más de 30 segundos al inicio de la jornada. Sabremos que es cierto si el tiempo medio es de 30 s o menos en al menos 4 de cada 5 conductores. |
+| **Qué (Simplest Useful Thing)** | Prueba de usabilidad con la app actual: cada conductor hace la verificación de identidad como lo haría al iniciar su turno, y se cronometra con los eventos de tracking. |
+
+
+| EX-10 · Lado posterior | |
+|---|---|
+| **Medidas** | - Segundos entre `identity_verification_start` y `identity_verification_complete` (PM-03)</br>- Número de intentos fallidos y motivo</br>- Percepción de molestia (1 a 5)</br>- Si el conductor necesitó ayuda |
+| **Condiciones** | - Unidad detenida, con el celular propio del conductor</br>- Tres intentos por conductor: con buena luz, con poca luz y con red 4G débil</br>- Datos de prueba marcados con `experiment_session` |
+| **Escala** | 5 conductores, 3 intentos cada uno, 15 intentos. Duración estimada: 2 a 3 días. |
+
+
+_Tarjeta EX-10. Tiempo de verificación de identidad - Elaboración propia._
+
 ## 8.2. Experiment Design
 
 ### 8.2.1. Hypotheses.
