@@ -188,6 +188,9 @@ La Tarjeta de Experimento captura lo esencial antes de ejecutar. El **lado front
 | **Condiciones** | - Empresas de Lima y Callao con 3 o más unidades</br>- Incidentes de los últimos 3 meses</br>- Entrevista de 20 a 30 minutos, sin mostrar Avisum para no sesgar las respuestas |
 | **Escala** | 5 empresas (las 3 ya entrevistadas más 2 nuevas), 2 incidentes por empresa, hasta 10 incidentes. Duración estimada: 1 semana. |
 
+EX-01 (después de la línea 189):
+| **Análisis estadístico** | Exploratoria, sin α ni poder. Criterio de parada: 2 entrevistas seguidas sin pasos o motivos nuevos. Análisis temático inductivo y mediana y rango de los minutos del hecho al aviso y del aviso a la primera acción (hasta 10 incidentes). |
+| **Decisión principal** | Los tiempos medianos quedan como línea base de BM-01 y PM-06 para comparar con EX-02. Si con 5 empresas no se cumple el criterio de parada, se agregan entrevistas hasta cumplirlo. |
 
 _Tarjeta EX-01. Línea base de respuesta ante incidentes - Elaboración propia._
 
@@ -207,6 +210,9 @@ _Tarjeta EX-01. Línea base de respuesta ante incidentes - Elaboración propia._
 | **Condiciones** | - Recorrido urbano en vehículo en movimiento</br>- Tres condiciones de red: 4G estable, 4G débil y sin datos con recuperación</br>- Backend activo y backend tras un periodo de inactividad (arranque en frío)</br>- Umbrales propuestos: entrega mayor o igual a 95 %, notificación en panel en 5 s o menos (mediana) y ACK en 10 s o menos |
 | **Escala** | 30 alertas por condición de red (90 en total) y 10 llamadas de comparación. Dos recorridos. Duración estimada: 1 semana, después de EX-01. |
 
+EX-02 (después de la línea 208):
+| **Análisis estadístico** | Belief-led (H-01). α = 0,05 bilateral y poder 0,80. Mediana y percentil 95 de la latencia por condición de red. Wilcoxon de rangos con signo frente al umbral de 5 s. Clopper-Pearson al 95 % para la tasa de entrega (30 de 30 da un límite inferior de 90,5 %). Mann-Whitney U entre 30 alertas y 10 llamadas. Efecto mínimo detectable: d ≈ 0,53 frente al umbral y d ≈ 1,05 frente a la llamada. |
+| **Decisión principal** | Se rechaza H0 si en al menos 2 de las 3 condiciones de red se cumplen la entrega ≥ 95 %, el panel en ≤ 5 s (mediana) y el ACK en ≤ 10 s. Si no, no se rechaza H0 y se revisa el protocolo de comunicación (WebSocket o polling) o se implementa reintento con almacenamiento local. |
 
 _Tarjeta EX-02. Alerta frente a llamada telefónica - Elaboración propia._
 
@@ -226,6 +232,9 @@ _Tarjeta EX-02. Alerta frente a llamada telefónica - Elaboración propia._
 | **Condiciones** | - Unidad detenida y apagada. No se pide operar la app mientras se conduce, por seguridad</br>- Celular en el soporte habitual del conductor</br>- Tres intentos por conductor, el último de noche o con poca luz |
 | **Escala** | 5 conductores (los 3 entrevistados, entre ellos la conductora que pidió la alarma silenciosa, más 2 nuevos), 3 intentos cada uno, 15 intentos. Duración estimada: 2 a 3 días. |
 
+EX-03 (después de la línea 227):
+| **Análisis estadístico** | Belief-led (H-02). α = 0,05 y poder 0,80. Proporción de conductores que logran ≤ 3 s y ≤ 2 toques con intervalo exacto de Clopper-Pearson, tiempo medio con desviación estándar y tasa de detección del gesto de control de forma descriptiva. Si en 15 intentos no hay fallos, el límite superior de la tasa de fallo es ≈ 18 %. Los intentos de un mismo conductor no son independientes, por lo que el cálculo es aproximado. |
+| **Decisión principal** | Se rechaza H0 si al menos 4 de 5 conductores superan el umbral en los 3 intentos y ninguno es detectado en el último intento. Si no, no se rechaza H0 y se rediseña la ubicación y el gesto del botón de alerta. |
 
 _Tarjeta EX-03. Activación discreta de la alerta - Elaboración propia._
 
@@ -245,6 +254,9 @@ _Tarjeta EX-03. Activación discreta de la alerta - Elaboración propia._
 | **Condiciones** | - Entrevista individual de 20 minutos y con confidencialidad</br>- Conductores de distintas rutas y turnos, incluyendo al menos una mujer</br>- Sin presentar el botón como solución para no inducir respuestas |
 | **Escala** | 6 conductores, entre ellos los 3 ya entrevistados. Duración estimada: 1 semana, en paralelo con EX-01. |
 
+EX-04 (después de la línea 246):
+| **Análisis estadístico** | Exploratoria, sin α ni poder. Criterio de parada: saturación de motivos de no uso. Análisis temático inductivo y frecuencia de menciones por motivo. |
+| **Decisión principal** | Los motivos más frecuentes definen ajustes de diseño o de protocolo antes del siguiente ciclo. Si con 6 conductores no hay saturación, se agregan entrevistas. |
 
 _Tarjeta EX-04. Cuándo no usaría el botón - Elaboración propia._
 
@@ -264,6 +276,9 @@ _Tarjeta EX-04. Cuándo no usaría el botón - Elaboración propia._
 | **Condiciones** | - Panel desplegado, alerta simulada con una unidad de prueba</br>- Operadores de empresas de Lima y Callao con 3 o más unidades</br>- Una alerta en horario de oficina y otra en horario nocturno, si la empresa tiene turno de noche |
 | **Escala** | 5 operadores (de las empresas ya entrevistadas más nuevas), 2 alertas cada uno, 10 alertas. Duración estimada: 2 a 3 días, después de EX-01. |
 
+EX-05 (después de la línea 265):
+| **Análisis estadístico** | Belief-led (H-03), prueba formativa por el tamaño de la muestra. Proporción de operadores con reacción ≤ 2 min con Clopper-Pearson al 95 % (5 de 5 da un límite inferior de 54,9 % y 4 de 5 de 34,3 %), y mediana y máximo del tiempo de reacción (PM-06). El umbral se aplica como criterio de decisión y no como prueba concluyente. |
+| **Decisión principal** | Se rechaza H0 si al menos 4 de 5 operadores reaccionan en ≤ 2 min con no más de 10 min de entrenamiento. Si no, no se rechaza H0 y se agrega sonido y notificación push al panel y se revisa la UX. |
 
 _Tarjeta EX-05. Decisión de la central ante una alerta - Elaboración propia._
 
@@ -283,6 +298,9 @@ _Tarjeta EX-05. Decisión de la central ante una alerta - Elaboración propia._
 | **Condiciones** | - Rutas reales de Lima y Callao, en turno de operación</br>- Al menos una ruta con zonas conocidas de baja señal</br>- Recorrido como pasajero o con la unidad en marcha, sin operar el celular al conducir |
 | **Escala** | 6 conductores (los 3 ya entrevistados más 3 nuevos) y 3 rutas. Duración estimada: 1 semana, en paralelo con EX-01. |
 
+EX-06 (después de la línea 284):
+| **Análisis estadístico** | Exploratoria, sin α ni poder. Criterio de parada: saturación de respuestas sobre dispositivos y cobertura. Estadística descriptiva: porcentaje de conductores por sistema operativo y plan de datos, y duración de los tramos sin señal por ruta. |
+| **Decisión principal** | Los tramos sin señal fijan las condiciones de red de EX-02 (4G débil y sin datos). Si hay tramos críticos sin cobertura, se prioriza el almacenamiento local con reintento automático. |
 
 _Tarjeta EX-06. Dispositivos y cobertura de los conductores - Elaboración propia._
 
@@ -302,6 +320,9 @@ _Tarjeta EX-06. Dispositivos y cobertura de los conductores - Elaboración propi
 | **Condiciones** | - Recorridos reales, uno en hora punta y otro fuera de ella</br>- Mismo punto de instalación del sensor en todas las mediciones</br>- Contador manual que no ve la pantalla del sensor |
 | **Escala** | 3 recorridos y al menos 30 mediciones (paradas). Duración estimada: 2 a 3 días, cuando el sensor esté instalado en una unidad. |
 
+EX-07 (después de la línea 303):
+| **Análisis estadístico** | Belief-led (H-06). Precisión por medición (PM-05) y proporción de mediciones con precisión ≥ 90 % con Clopper-Pearson al 95 % (con 30 mediciones, 27 aciertos dan un límite inferior de 76,1 % y 24 aciertos de 64,3 %). Mediana del error absoluto de conteo por situación. El umbral se aplica como criterio de decisión y no como prueba concluyente. |
+| **Decisión principal** | Se rechaza H0 si la precisión es ≥ 90 % en al menos el 80 % de las mediciones (24 de 30 o más). Si no, no se rechaza H0 y se evalúa otra tecnología de sensor o se ajusta el modelo de detección. |
 
 _Tarjeta EX-07. Precisión del sensor de pasajeros - Elaboración propia._
 
@@ -321,6 +342,9 @@ _Tarjeta EX-07. Precisión del sensor de pasajeros - Elaboración propia._
 | **Condiciones** | - Empresas de Lima y Callao con 3 o más unidades</br>- Se muestra primero el sistema y después se pregunta el precio, sin sugerir la respuesta</br>- Es disposición declarada, no un pago real: se registra así en el análisis |
 | **Escala** | 5 empresas (las 3 ya entrevistadas más 2 nuevas). Duración estimada: 1 semana, después de EX-01. |
 
+EX-08 (después de la línea 322):
+| **Análisis estadístico** | Belief-led (H-04), prueba formativa. Proporción de empresas con disposición declarada de pago con Clopper-Pearson al 95 % (3 de 5 da un límite inferior de 18,9 % y 5 de 5 de 54,9 %) y mediana del precio máximo declarado. Es disposición declarada, no pago real. |
+| **Decisión principal** | Se rechaza H0 si al menos 3 de 5 empresas confirman disposición de pago después de la demostración. Si no, no se rechaza H0 y se revisa el modelo de precios o el empaquetado de la solución. |
 
 _Tarjeta EX-08. Disposición de pago de S/ 99 por unidad - Elaboración propia._
 
@@ -340,6 +364,9 @@ _Tarjeta EX-08. Disposición de pago de S/ 99 por unidad - Elaboración propia._
 | **Condiciones** | - Entrevista individual, con confidencialidad y sin presencia de la empresa</br>- Conductores de distintas rutas y turnos, incluyendo al menos una mujer</br>- Se realiza después de EX-04, para no condicionar sus respuestas sobre el uso del botón |
 | **Escala** | 5 conductores (los 3 ya entrevistados más 2 nuevos). Duración estimada: 2 a 3 días. |
 
+EX-09 (después de la línea 341):
+| **Análisis estadístico** | Belief-led (H-07), prueba formativa. Proporción de conductores que puntúan 4 o 5 con Clopper-Pearson al 95 % (4 de 5 da un límite inferior de 34,3 %), mediana del puntaje de 1 a 5 y análisis temático de los motivos. |
+| **Decisión principal** | Se rechaza H0 si al menos 4 de 5 conductores puntúan con 4 o 5 "Me siento protegido, no vigilado". Si no, no se rechaza H0 y se ajusta la comunicación del producto y se agregan controles de privacidad visibles. |
 
 _Tarjeta EX-09. Protección o vigilancia - Elaboración propia._
 
@@ -359,6 +386,9 @@ _Tarjeta EX-09. Protección o vigilancia - Elaboración propia._
 | **Condiciones** | - Unidad detenida, con el celular propio del conductor</br>- Tres intentos por conductor: con buena luz, con poca luz y con red 4G débil</br>- Datos de prueba marcados con `experiment_session` |
 | **Escala** | 5 conductores, 3 intentos cada uno, 15 intentos. Duración estimada: 2 a 3 días. |
 
+EX-10 (después de la línea 360):
+| **Análisis estadístico** | Belief-led (H-05), prueba formativa. Tiempo medio de verificación por conductor (3 intentos) con desviación estándar, y proporción de conductores con media ≤ 30 s con Clopper-Pearson al 95 % (4 de 5 da un límite inferior de 34,3 %). |
+| **Decisión principal** | Se rechaza H0 si el tiempo medio es ≤ 30 s en al menos 4 de 5 conductores. Si no, no se rechaza H0 y se simplifica el flujo de validación (menos pasos, biometría más rápida). |
 
 _Tarjeta EX-10. Tiempo de verificación de identidad - Elaboración propia._
 
