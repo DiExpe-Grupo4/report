@@ -170,7 +170,7 @@ _Tabla 10. Ejemplo de backlog profundo para BQ-02 - Elaboración propia._
 
 ### 8.1.5. Experiment Cards.
 
-La Tarjeta de Experimento captura lo esencial antes de ejecutar. El **lado frontal** registra la pregunta, el por qué, la hipótesis (si aplica) y el qué: la cosa más simple y útil (Simplest Useful Thing) que permite responder. El **lado posterior** detalla la configuración: medidas, condiciones y escala. Se presentan las tarjetas de las cuatro preguntas con mayor puntuación; las demás se elaborarán cuando lleguen a la cabeza del backlog.
+La Tarjeta de Experimento captura lo esencial antes de ejecutar. El **lado frontal** registra la pregunta, el por qué, la hipótesis (si aplica) y el qué: la cosa más simple y útil (Simplest Useful Thing) que permite responder. El **lado posterior** detalla la configuración: medidas, condiciones y escala. Se presentan las tarjetas de las 10 preguntas de mayor puntuación (puestos 1 a 10 de la Tabla 9); EQ-03 (puesto 11, el de menor puntuación) queda pendiente de diseño para cuando llegue a la cabeza del backlog.
 
 **Tarjeta EX-01 · EQ-01 · Línea base de respuesta ante incidentes**
 
@@ -248,6 +248,121 @@ _Tarjeta EX-03. Activación discreta de la alerta - Elaboración propia._
 
 _Tarjeta EX-04. Cuándo no usaría el botón - Elaboración propia._
 
+**Tarjeta EX-05 · BQ-03 · Atención de la alerta en el panel**
+
+| EX-05 · Lado frontal | |
+|---|---|
+| **Pregunta** | ¿Es cierto que una persona de la empresa puede ver, entender y decidir ante una alerta en el panel en un tiempo razonable? |
+| **Por qué** | Una alerta recibida y nadie que actúe no reduce el riesgo (Tabla 9, puesto 5). Es el siguiente eslabón después de que la alerta llega a la central (H-01). |
+| **Hipótesis** | Creemos que un operador de la central puede ver, interpretar y tomar una primera decisión ante una alerta en el panel en ≤ 2 minutos desde su llegada (H-03). Sabremos que es cierto si se cumplen los umbrales del lado posterior. |
+| **Qué (Simplest Useful Thing)** | Prueba de usabilidad con el panel ya desplegado: se inyectan alertas de prueba (marcadas `experiment_session: true`) y se cronometra a un operador, sin más de 10 minutos de entrenamiento previo, desde que la alerta aparece hasta que ejecuta una primera acción. |
+
+
+| EX-05 · Lado posterior | |
+|---|---|
+| **Medidas** | - Segundos entre `alert_received` y `alert_viewed`</br>- Segundos entre `alert_viewed` y `alert_action_taken` (PM-06)</br>- Tipo de acción ejecutada</br>- Minutos de entrenamiento previo recibido |
+| **Condiciones** | - Operador sin más de 10 minutos de entrenamiento previo</br>- Panel con alertas clasificadas por gravedad visibles</br>- Una sesión diurna y una de madrugada</br>- Alertas inyectadas con `experiment_session: true` para no mezclarse con producción |
+| **Escala** | 5 operadores (representantes de las empresas ya entrevistadas), 2 alertas por operador (10 observaciones). Duración estimada: 3 a 5 días, después de EX-02. |
+
+
+_Tarjeta EX-05. Atención de la alerta en el panel - Elaboración propia._
+
+**Tarjeta EX-06 · EQ-02 · Dispositivos y cobertura de los conductores**
+
+| EX-06 · Lado frontal | |
+|---|---|
+| **Pregunta** | ¿Qué dispositivos y cobertura de datos tienen los conductores en sus rutas? |
+| **Por qué** | La alerta depende de datos móviles; sin cobertura el sistema falla donde más se necesita (Tabla 9, puesto 6). Define las condiciones de red reales bajo las que debe operar EX-02. |
+| **Hipótesis** | No aplica (pregunta exploratoria). |
+| **Qué (Simplest Useful Thing)** | Encuesta corta de inventario de dispositivo (modelo, operador, plan de datos) a conductores, más una medición de intensidad de señal durante un recorrido de ruta de riesgo. No requiere construir nada. |
+
+
+| EX-06 · Lado posterior | |
+|---|---|
+| **Medidas** | - Modelo y antigüedad del celular</br>- Operador y tipo de plan de datos</br>- % de batería consumida en el turno</br>- Tramos de ruta con señal débil o nula |
+| **Condiciones** | - Recorrido real de una ruta identificada como de riesgo (2.2.2)</br>- Medición con una app de intensidad de señal</br>- Encuesta de 5 minutos, sin mostrar Avisum |
+| **Escala** | 10 conductores (encuesta) y 1 a 2 recorridos de medición de señal. Duración estimada: 3 a 4 días, en paralelo con EX-01. |
+
+
+_Tarjeta EX-06. Dispositivos y cobertura de los conductores - Elaboración propia._
+
+**Tarjeta EX-07 · BQ-06 · Precisión del sensor de pasajeros**
+
+| EX-07 · Lado frontal | |
+|---|---|
+| **Pregunta** | ¿Es cierto que el sensor cuenta pasajeros con una precisión aceptable en condiciones reales de ruta? |
+| **Por qué** | El conteo es una pieza técnica con riesgo de hardware y apoya la gestión de emergencias (Tabla 9, puesto 7). |
+| **Hipótesis** | Creemos que el sensor cuenta pasajeros con una precisión ≥ 90 % en condiciones reales de ruta, incluida hora punta y subidas/bajadas simultáneas (H-06). |
+| **Qué (Simplest Useful Thing)** | Conteo manual de referencia (una persona contando en la puerta) en paralelo al conteo automático del sensor ya instalado, durante un recorrido real. |
+
+
+| EX-07 · Lado posterior | |
+|---|---|
+| **Medidas** | - PM-05: precisión del sensor frente al conteo manual</br>- Conteo por tramo horario (punta vs. valle)</br>- Error desglosado en subidas y en bajadas |
+| **Condiciones** | - Unidad con el sensor ya instalado y funcionando</br>- Recorrido con al menos un tramo de hora punta</br>- Un observador dedicado solo a contar manualmente |
+| **Escala** | 1 a 2 unidades, 1 recorrido completo por unidad (mañana y tarde). Duración estimada: 2 a 3 días. |
+
+
+_Tarjeta EX-07. Precisión del sensor de pasajeros - Elaboración propia._
+
+**Tarjeta EX-08 · BQ-04 · Disposición a pagar S/ 99 por unidad al mes**
+
+| EX-08 · Lado frontal | |
+|---|---|
+| **Pregunta** | ¿Es cierto que las empresas estarían dispuestas a pagar S/ 99 por unidad al mes? |
+| **Por qué** | Sostiene el modelo de ingresos y la decisión de compra (Tabla 9, puesto 8). |
+| **Hipótesis** | Creemos que al menos 3 de cada 5 empresas con 3 o más unidades declaran disposición a pagar S/ 99 por unidad al mes tras ver el sistema en funcionamiento (H-04). |
+| **Qué (Simplest Useful Thing)** | Demostración en vivo del sistema (apoyada en los avances de EX-01 a EX-03 si ya están disponibles) seguida de una pregunta directa de disposición de pago. |
+
+
+| EX-08 · Lado posterior | |
+|---|---|
+| **Medidas** | - Respuesta sí/no de disposición a pagar S/ 99</br>- Precio alternativo mencionado si la respuesta es no</br>- Funcionalidad que más valoran (ranking) |
+| **Condiciones** | - Empresas con 3 o más unidades</br>- Demo de 15 a 20 minutos antes de la pregunta</br>- Representante con poder de decisión o acceso directo a quien decide (ver EQ-03) |
+| **Escala** | 5 empresas (las 3 ya entrevistadas más 2 nuevas). Duración estimada: 1 semana. |
+
+
+_Tarjeta EX-08. Disposición a pagar S/ 99 por unidad al mes - Elaboración propia._
+
+**Tarjeta EX-09 · BQ-07 · Percepción de protección vs. vigilancia**
+
+| EX-09 · Lado frontal | |
+|---|---|
+| **Pregunta** | ¿Es cierto que los conductores perciben el seguimiento de ubicación como protección y no como vigilancia? |
+| **Por qué** | El rechazo por sensación de vigilancia frenaría la adopción de los conductores (Tabla 9, puesto 9). |
+| **Hipótesis** | Creemos que al menos 4 de cada 5 conductores perciben el seguimiento de ubicación como una medida de protección y no como vigilancia (H-07). |
+| **Qué (Simplest Useful Thing)** | Mostrar la funcionalidad de seguimiento en la app/panel y aplicar una escala Likert con la afirmación "Me siento protegido, no vigilado". |
+
+
+| EX-09 · Lado posterior | |
+|---|---|
+| **Medidas** | - Puntuación Likert (1 a 5) a "Me siento protegido, no vigilado"</br>- Comentarios abiertos sobre la función |
+| **Condiciones** | - Conductores que ya usaron o vieron el prototipo</br>- Explicación breve y neutral del propósito del seguimiento antes de preguntar, para no sesgar la respuesta |
+| **Escala** | 5 conductores (los 3 entrevistados más 2 nuevos, incluida al menos una mujer). Duración estimada: 2 a 3 días; puede combinarse con EX-04. |
+
+
+_Tarjeta EX-09. Percepción de protección vs. vigilancia - Elaboración propia._
+
+**Tarjeta EX-10 · BQ-05 · Verificación de identidad y tiempo de inicio de jornada**
+
+| EX-10 · Lado frontal | |
+|---|---|
+| **Pregunta** | ¿Es cierto que la verificación de identidad no retrasa el inicio de la jornada del conductor? |
+| **Por qué** | La fricción en el arranque de la jornada podría llevar a evitar el sistema (Tabla 9, puesto 10). |
+| **Hipótesis** | Creemos que la verificación de identidad del conductor no agrega más de 30 segundos al inicio de la jornada (H-05). |
+| **Qué (Simplest Useful Thing)** | Cronometraje del flujo de verificación ya implementado (`identity_verification_start` a `identity_verification_complete`) en condiciones reales de inicio de turno. |
+
+
+| EX-10 · Lado posterior | |
+|---|---|
+| **Medidas** | - PM-03: segundos de verificación</br>- Método usado (QR o facial)</br>- Éxito o fallo del intento |
+| **Condiciones** | - Inicio real de turno (de madrugada, como describe 2.2.2)</br>- Al menos un intento con poca luz |
+| **Escala** | 5 conductores, 2 intentos cada uno (10 observaciones). Duración estimada: 2 a 3 días. |
+
+
+_Tarjeta EX-10. Verificación de identidad y tiempo de inicio de jornada - Elaboración propia._
+
+
 ## 8.2. Experiment Design
 
 ### 8.2.1. Hypotheses.
@@ -260,15 +375,15 @@ Cada hipótesis de trabajo (H1) se empareja con una **hipótesis nula (H0)**, qu
 |---|---|---|---|---|---|
 | H-01 | BQ-02 | Creemos que la alerta de Avisum llega al panel de la central y el conductor recibe la confirmación (ACK) más rápido que una llamada telefónica al número de la empresa. | La alerta de Avisum no es más rápida ni más confiable que la llamada telefónica: los umbrales (panel ≤ 5 s, ACK ≤ 10 s, entrega ≥ 95 %) se cumplen en una sola de las 3 condiciones de red o en ninguna, y cualquier diferencia con la llamada se debe al azar. | Tasa de entrega ≥ 95 %; notificación en el panel en ≤ 5 s (mediana); ACK en ≤ 10 s; cumplidos en al menos 2 de las 3 condiciones de red evaluadas. | EX-02 |
 | H-02 | BQ-01 | Creemos que un conductor puede activar la alerta de forma discreta en ≤ 3 s, con un máximo de 2 toques y sin que el observador lo detecte. | El conductor no puede activar la alerta de forma discreta: menos de 4 de cada 5 conductores logran ≤ 3 s y ≤ 2 toques en los 3 intentos, o el observador detecta la acción en el último intento. | Al menos 4 de cada 5 conductores superan el umbral en los 3 intentos; ninguno es detectado por el observador en el último intento (con poca luz). | EX-03 |
-| H-03 | BQ-03 | Creemos que un operador de la central puede ver, interpretar y tomar una primera decisión ante una alerta en el panel en ≤ 2 minutos desde su llegada. | Los operadores no logran ver, interpretar y decidir en ≤ 2 minutos: menos de 4 de cada 5 reaccionan dentro del umbral, o lo logran solo con más de 10 minutos de entrenamiento. | ≥ 4 de cada 5 operadores reaccionan dentro del umbral sin haber recibido más de 10 minutos de entrenamiento previo. | Diferido (Tabla 9) |
-| H-04 | BQ-04 | Creemos que al menos 3 de cada 5 empresas con 3 o más unidades declaran disposición a pagar S/ 99 por unidad al mes tras ver el sistema en funcionamiento. | Menos de 3 de cada 5 empresas con 3 o más unidades declaran disposición a pagar S/ 99 por unidad al mes tras ver el sistema. | Mínimo 3 de 5 empresas confirman disposición de pago después de la demostración. | Diferido (Tabla 9) |
-| H-05 | BQ-05 | Creemos que la verificación de identidad del conductor no agrega más de 30 segundos al inicio de la jornada. | La verificación de identidad agrega más de 30 segundos al inicio de la jornada: el tiempo medio supera 30 s o menos de 4 de cada 5 conductores lo cumplen. | Tiempo medio de verificación ≤ 30 s en al menos 4 de cada 5 conductores en la prueba. | Diferido (Tabla 9) |
-| H-06 | BQ-06 | Creemos que el sensor cuenta pasajeros con una precisión ≥ 90 % en condiciones reales de ruta (hora punta, subidas y bajadas simultáneas). | La precisión del sensor es menor a 90 % en condiciones reales de ruta, o solo se alcanza en menos del 80 % de las mediciones. | Precisión ≥ 90 % en al menos 80 % de las mediciones registradas durante el recorrido de prueba. | Diferido (Tabla 9) |
-| H-07 | BQ-07 | Creemos que al menos 4 de cada 5 conductores perciben el seguimiento de ubicación como una medida de protección y no como vigilancia. | Menos de 4 de cada 5 conductores perciben el seguimiento como protección: puntúan con 3 o menos la afirmación "Me siento protegido, no vigilado". | ≥ 4 de cada 5 conductores puntúan la afirmación "Me siento protegido, no vigilado" con 4 o 5 en escala de 1 a 5 tras ver la funcionalidad. | Diferido (Tabla 9) |
+| H-03 | BQ-03 | Creemos que un operador de la central puede ver, interpretar y tomar una primera decisión ante una alerta en el panel en ≤ 2 minutos desde su llegada. | Los operadores no logran ver, interpretar y decidir en ≤ 2 minutos: menos de 4 de cada 5 reaccionan dentro del umbral, o lo logran solo con más de 10 minutos de entrenamiento. | ≥ 4 de cada 5 operadores reaccionan dentro del umbral sin haber recibido más de 10 minutos de entrenamiento previo. | EX-05 |
+| H-04 | BQ-04 | Creemos que al menos 3 de cada 5 empresas con 3 o más unidades declaran disposición a pagar S/ 99 por unidad al mes tras ver el sistema en funcionamiento. | Menos de 3 de cada 5 empresas con 3 o más unidades declaran disposición a pagar S/ 99 por unidad al mes tras ver el sistema. | Mínimo 3 de 5 empresas confirman disposición de pago después de la demostración. | EX-08 |
+| H-05 | BQ-05 | Creemos que la verificación de identidad del conductor no agrega más de 30 segundos al inicio de la jornada. | La verificación de identidad agrega más de 30 segundos al inicio de la jornada: el tiempo medio supera 30 s o menos de 4 de cada 5 conductores lo cumplen. | Tiempo medio de verificación ≤ 30 s en al menos 4 de cada 5 conductores en la prueba. | EX-10 |
+| H-06 | BQ-06 | Creemos que el sensor cuenta pasajeros con una precisión ≥ 90 % en condiciones reales de ruta (hora punta, subidas y bajadas simultáneas). | La precisión del sensor es menor a 90 % en condiciones reales de ruta, o solo se alcanza en menos del 80 % de las mediciones. | Precisión ≥ 90 % en al menos 80 % de las mediciones registradas durante el recorrido de prueba. | EX-07 |
+| H-07 | BQ-07 | Creemos que al menos 4 de cada 5 conductores perciben el seguimiento de ubicación como una medida de protección y no como vigilancia. | Menos de 4 de cada 5 conductores perciben el seguimiento como protección: puntúan con 3 o menos la afirmación "Me siento protegido, no vigilado". | ≥ 4 de cada 5 conductores puntúan la afirmación "Me siento protegido, no vigilado" con 4 o 5 en escala de 1 a 5 tras ver la funcionalidad. | EX-09 |
 
 _Tabla 11. Hipótesis del proyecto Avisum - Elaboración propia._
 
-"Diferido" significa que la pregunta está en el backlog (Tabla 9) y su experimento se diseñará cuando llegue a la cabeza; en este ciclo solo se ejecutan EX-01 a EX-04.
+"Diferido" se mantiene solo para EQ-03 (Tabla 9, puesto 11): es la única pregunta cuyo experimento no se ha diseñado todavía. Las hipótesis H-03 a H-07, antes diferidas, ya cuentan con tarjeta propia (EX-05 a EX-10, sección 8.1.5); "ejecutarse" en este ciclo sigue significando diseñado y listo para correr en campo, no corrido con datos reales.
 
 ---
 
@@ -291,10 +406,10 @@ Las métricas de negocio son los indicadores de alto nivel con los que Avisum me
 |---|---|---|---|---|---|---|
 | PM-01 | Latencia de alerta extremo a extremo | Segundos entre la pulsación del botón y la aparición de la alerta en el panel | t(`alert_received`) − t(`alert_button_pressed`); se reporta la mediana | Eventos del plan de tracking (campo `latency_from_press_ms`) y cronómetro manual | Mediana ≤ 5 s | EX-02 |
 | PM-02 | Tasa de entrega de alertas | Porcentaje de alertas que llegan al panel sin intervención manual | (alertas recibidas en el panel / alertas enviadas por el conductor) × 100 | Comparación de `alert_button_pressed` con `alert_received` | ≥ 95 % | EX-02 |
-| PM-03 | Tiempo de verificación de identidad | Segundos desde que el conductor abre la validación hasta la confirmación | t(`identity_verification_complete`) − t(`identity_verification_start`); se reporta la media | Eventos `identity_verification_*` (campo `duration_ms`) | ≤ 30 s | Diferido (H-05); se alimenta de los eventos identity_verification_* de 8.2.8 |
+| PM-03 | Tiempo de verificación de identidad | Segundos desde que el conductor abre la validación hasta la confirmación | t(`identity_verification_complete`) − t(`identity_verification_start`); se reporta la media | Eventos `identity_verification_*` (campo `duration_ms`) | ≤ 30 s | EX-10 |
 | PM-04 | Tiempo de activación discreta | Segundos hasta pulsar el botón de alerta sin ser detectado | t(pulsación) − t(inicio del intento) | Cronómetro manual y observación directa | ≤ 3 s | EX-03 |
-| PM-05 | Precisión del sensor de pasajeros | Porcentaje de conteos correctos respecto al conteo manual de referencia | (1 − \|conteo del sensor − conteo manual\| / conteo manual) × 100 | Evento `passenger_count_updated` con `source` = sensor o manual | ≥ 90 % | Diferido (H-06, BQ-06) |
-| PM-06 | Tiempo de reacción del operador en el panel | Segundos desde que la alerta aparece en el panel hasta que el operador ejecuta la primera acción | t(`alert_action_taken`) − t(`alert_received`); `alert_viewed` desglosa el tiempo de lectura | Eventos del panel (8.2.8) | ≤ 120 s | EX-01 (línea base); la medición con Avisum depende de un experimento diferido (H-03, BQ-03) |
+| PM-05 | Precisión del sensor de pasajeros | Porcentaje de conteos correctos respecto al conteo manual de referencia | (1 − \|conteo del sensor − conteo manual\| / conteo manual) × 100 | Evento `passenger_count_updated` con `source` = sensor o manual | ≥ 90 % | EX-07 |
+| PM-06 | Tiempo de reacción del operador en el panel | Segundos desde que la alerta aparece en el panel hasta que el operador ejecuta la primera acción | t(`alert_action_taken`) − t(`alert_received`); `alert_viewed` desglosa el tiempo de lectura | Eventos del panel (8.2.8) | ≤ 120 s | EX-01 (línea base); EX-05 (medición con Avisum) |
 
 _Tabla 12. Domain Business Metrics - Elaboración propia._
 
@@ -306,6 +421,12 @@ _Tabla 12. Domain Business Metrics - Elaboración propia._
 | EX-02 | H-01 | PM-01 y PM-02 |
 | EX-03 | H-02 | PM-04 |
 | EX-04 | Exploratoria (EQ-04) | Ninguna: solo medidas cualitativas (Tabla 13) |
+| EX-05 | H-03 | PM-06 (con Avisum) |
+| EX-06 | Exploratoria (EQ-02) | Ninguna: insumo para las condiciones de red de EX-02 |
+| EX-07 | H-06 | PM-05 |
+| EX-08 | H-04 | BM-03 (como señal de adopción esperada) |
+| EX-09 | H-07 | Ninguna métrica de la Tabla 12: medida cualitativa propia (Tabla 13) |
+| EX-10 | H-05 | PM-03 |
 
 _Tabla 12.1. Trazabilidad experimento-métrica - Elaboración propia._
 
@@ -335,6 +456,12 @@ Cada medida se expresa como una variable concreta, observable y registrable, lig
 | EX-04 | Situaciones en que no usaría el botón | Cualitativa | Transcripción de entrevista |
 | EX-04 | Motivos de no uso (represalias, desconfianza, vergüenza) | Categórica nominal | Codificación temática |
 | EX-04 | Cambio de diseño o protocolo que lo haría usarlo | Cualitativa | Transcripción de entrevista |
+| EX-05 | Segundos entre alert_received y alert_viewed, y entre alert_viewed y alert_action_taken | Cuantitativa continua | Eventos del panel (8.2.8) |
+| EX-06 | Modelo de celular, operador y plan de datos; tramos de ruta con señal débil | Categórica / cuantitativa | Encuesta y medición de señal |
+| EX-07 | Conteo del sensor vs. conteo manual por tramo horario | Cuantitativa discreta | Evento passenger_count_updated y conteo manual |
+| EX-08 | Disposición a pagar (sí/no) y precio alternativo mencionado | Dicotómica / cuantitativa | Entrevista estructurada post-demo |
+| EX-09 | Puntuación Likert a "Me siento protegido, no vigilado" | Cuantitativa ordinal | Escala Likert post-demostración |
+| EX-10 | Segundos de verificación (identity_verification_*) y método usado | Cuantitativa continua / categórica | Eventos identity_verification_* (8.2.8) |
 
 _Tabla 13. Medidas por experimento - Elaboración propia._
 
@@ -381,6 +508,42 @@ Las condiciones definen el entorno bajo el cual se ejecuta cada experimento para
 - Confidencialidad explicada al inicio y grabación solo con consentimiento explícito.
 - Al menos una conductora mujer en la muestra.
 
+**EX-05 — Atención de la alerta en el panel** (belief-led, H-03)
+
+- Operador sin más de 10 minutos de entrenamiento previo sobre el panel.
+- Alertas inyectadas con `experiment_session: true`, clasificadas por gravedad.
+- Una sesión diurna y una de madrugada, para cubrir el turno nocturno descrito en 2.2.2.
+
+**EX-06 — Dispositivos y cobertura de los conductores** (exploratoria: límites del grupo de estudio)
+
+- Conductores de rutas identificadas como de riesgo (2.2.2).
+- Encuesta breve (5 minutos) sin mostrar el prototipo de Avisum.
+- Medición de señal hecha en un recorrido real, no simulada.
+
+**EX-07 — Precisión del sensor de pasajeros** (belief-led, H-06)
+
+- Unidad con el sensor de conteo ya instalado y en funcionamiento.
+- Recorrido con al menos un tramo de hora punta y uno de hora valle.
+- Un observador dedicado exclusivamente al conteo manual de referencia, sin otras tareas.
+
+**EX-08 — Disposición a pagar S/ 99 por unidad al mes** (belief-led, H-04)
+
+- Empresas con 3 o más unidades en operación.
+- Demostración en vivo de 15 a 20 minutos antes de preguntar por el precio.
+- Representante con poder de decisión o acceso directo a quien decide (coordinar con EX-09/EQ-03 cuando sea posible).
+
+**EX-09 — Percepción de protección vs. vigilancia** (belief-led, H-07)
+
+- Conductores que ya usaron o vieron el prototipo de seguimiento.
+- Explicación neutral del propósito del seguimiento antes de aplicar la escala Likert, para no inducir la respuesta.
+- Incluir al menos una conductora mujer en la muestra.
+
+**EX-10 — Verificación de identidad y tiempo de inicio de jornada** (belief-led, H-05)
+
+- Medición en el momento real de inicio de turno (de madrugada, según 2.2.2), no simulada en otro horario.
+- Al menos un intento de verificación con poca luz.
+- Registrar el método usado (QR o facial) para poder comparar ambos.
+
 **Ambiente Experimental (resumen consolidado).** La siguiente tabla reúne, en un solo lugar, el entorno técnico y físico ya descrito arriba para cada estudio, para no tener que recorrer los cuatro bloques por separado.
 
 | Experimento | Tipo de ambiente | Elementos del ambiente |
@@ -389,6 +552,12 @@ Las condiciones definen el entorno bajo el cual se ejecuta cada experimento para
 | EX-02 | Campo, sistema real desplegado | Vehículo en movimiento en recorrido urbano (≥ 20 min); 3 condiciones de red (4G estable, 4G débil, pérdida con recuperación); backend activo y backend en arranque en frío; sesión diurna y nocturna por condición. |
 | EX-03 | Laboratorio ligero, prototipo real | Vehículo detenido y apagado (por seguridad); celular en el soporte habitual; observador en el asiento de copiloto; 3 intentos por conductor con iluminación decreciente (normal → reducida → nocturna). |
 | EX-04 | Entrevista (sin sistema) | Lugar elegido por el conductor para su comodidad; escenarios hipotéticos en orden fijo; confidencialidad explicada antes de empezar; grabación solo con consentimiento explícito. |
+| EX-05 | Campo, sistema real desplegado | Panel ya desplegado; operador sin entrenamiento previo mayor a 10 min; alertas de prueba marcadas `experiment_session: true`; sesión diurna y de madrugada. |
+| EX-06 | Campo, sin sistema | Recorrido real de ruta de riesgo; medición de señal con app dedicada; encuesta breve sin mostrar Avisum. |
+| EX-07 | Campo, sistema real desplegado | Unidad con sensor instalado; recorrido con tramo de hora punta y de hora valle; observador dedicado al conteo manual. |
+| EX-08 | Demo controlada | Empresas con 3+ unidades; demo en vivo de 15-20 min; representante con poder de decisión. |
+| EX-09 | Demo controlada | Conductores con experiencia previa en el prototipo; explicación neutral antes de la escala Likert. |
+| EX-10 | Campo, sistema real desplegado | Inicio real de turno (madrugada); al menos un intento con poca luz; ambos métodos de verificación registrados. |
 
 _Tabla 14.1. Ambiente experimental consolidado por estudio - Elaboración propia._
 
@@ -406,6 +575,12 @@ La escala de cada experimento responde a la **certeza** (probabilidad de error a
 | EX-02 | Belief-led (H-01) | α = 0,05 (bilateral); poder 0,80 | Frente al umbral, con n = 30 por condición de red: d ≈ 0,53, equivalente a ≈ 1,1 s si la desviación estándar de la latencia fuera 2 s. Frente a la llamada (30 alertas contra 10 llamadas): d ≈ 1,05, equivalente a ≈ 3,1 s si la desviación estándar fuera 3 s | 90 alertas (30 por condición de red) + 10 llamadas de comparación | Solo se afirmarán diferencias grandes frente a la llamada, lo que es coherente con la ventaja esperada de varios segundos. Las 10 llamadas permiten estimar el intervalo de confianza del tiempo de llamada. Las sesiones se reparten además entre backend activo y en frío y entre día y noche (unas 7 u 8 alertas por combinación), por lo que el análisis estadístico se hace por condición de red y esas dos variables se reportan de forma descriptiva. Las desviaciones estándar son supuestos que se ajustarán con la primera sesión | 1 semana (después de EX-01) |
 | EX-03 | Belief-led (H-02) | α = 0,05; poder 0,80 | Tasa de fallo detectable ≈ 10 % (con 15 intentos de alerta, probabilidad 0,80 de ver al menos un fallo) | 5 conductores, 3 intentos de alerta y 3 del gesto de control cada uno (15 + 15 intentos) | La prueba es formativa: busca fallos sistemáticos, no estimar una proporción con precisión. Si no se observa ningún fallo en 15 intentos, el límite superior unilateral al 95 % de la tasa de fallo es ≈ 18 %. Los intentos de un mismo conductor no son independientes, por lo que el cálculo es una aproximación. El gesto de control se compara de forma descriptiva. Se prioriza incluir a los 3 conductores ya entrevistados por su familiaridad con el contexto | 2 a 3 días (en paralelo con EX-01) |
 | EX-04 | Exploratoria | No aplica. Criterio de parada: saturación de motivos de no uso | No aplica | 6 conductores | Se incluyen los 3 ya entrevistados más 3 nuevos de rutas distintas para maximizar diversidad de respuestas. | 1 semana (en paralelo con EX-01) |
+| EX-05 | Belief-led (H-03) | No se calcula poder formal: muestra pequeña y formativa | Detectar fallos sistemáticos de reacción, no estimar una proporción con precisión | 5 operadores, 2 alertas cada uno (10 observaciones) | Prueba de usabilidad ligera, análoga a EX-03; prioriza identificar problemas de UX sobre la precisión estadística | 3 a 5 días (después de EX-02) |
+| EX-06 | Exploratoria | No aplica. Criterio de parada: no aparecen nuevos modelos o patrones de cobertura en 2 recorridos seguidos | No aplica | 10 conductores (encuesta), 1 a 2 recorridos | Encuesta rápida de caracterización; no requiere tamaño muestral estadístico | 3 a 4 días (en paralelo con EX-01) |
+| EX-07 | Belief-led (H-06) | α = 0,05; poder 0,80 (aproximado) | MDE de precisión ≈ 5 puntos porcentuales frente al umbral de 90 %, asumiendo desviación moderada entre tramos | 1 a 2 unidades, 1 recorrido completo por unidad | Prueba formativa centrada en detectar errores grandes del sensor (subidas/bajadas simultáneas), no en estimar la precisión exacta | 2 a 3 días |
+| EX-08 | Belief-led (H-04) | No aplica (criterio de decisión binario por empresa, no prueba de hipótesis clásica) | Proporción mínima 3 de 5 (60 %) | 5 empresas | Muestra pequeña y de alto costo de reclutamiento; el umbral de 3/5 ya está fijado en la Tabla 11 (H-04) | 1 semana |
+| EX-09 | Belief-led (H-07) | No aplica (criterio de decisión binario, proporción mínima) | Proporción mínima 4 de 5 (80 %) | 5 conductores | Igual lógica que H-02/H-06: proporción de éxito con muestra pequeña y formativa | 2 a 3 días (combinable con EX-04) |
+| EX-10 | Belief-led (H-05) | α = 0,05; poder 0,80 (aproximado) | MDE ≈ 5 s frente al umbral de 30 s, asumiendo desviación estándar de 8-10 s | 5 conductores, 2 intentos cada uno (10 observaciones) | Tamaño reducido por tratarse de una medición operativa de bajo riesgo, ya implementada en producción | 2 a 3 días |
 
 _Tabla 15. Escala y decisiones de tamaño muestral - Elaboración propia._
 
@@ -427,6 +602,12 @@ La selección del método para cada experimento obedece a la naturaleza de la pr
 | EX-02 | H-01 (BQ-02): la alerta es más rápida que la llamada | Prueba de campo cuantitativa con cronometría y logs del backend | El sistema ya está desplegado en Render; la pregunta exige medidas numéricas de latencia bajo condiciones controladas pero realistas. El log del backend complementa la cronometría manual y reduce sesgo de observador. |
 | EX-03 | H-02 (BQ-01): la activación es discreta | Prueba de usabilidad con observador encubierto y gesto de control | La pregunta mezcla rendimiento (tiempo y toques) y comportamiento social (si el agresor lo detecta). Un estudio de laboratorio ligero con observador simula el contexto sin requerir un escenario de riesgo real. |
 | EX-04 | EQ-04: cuándo un conductor no usaría el botón | Entrevista semiestructurada con escenarios hipotéticos | Pregunta exploratoria sobre comportamiento en situaciones de riesgo. No es ético ni práctico replicar las situaciones reales; los escenarios permiten aproximarse a las motivaciones sin exponer a los participantes. |
+| EX-05 | H-03 (BQ-03): la central reacciona a tiempo | Prueba de usabilidad con alertas inyectadas y cronometría del panel | El panel ya está desplegado; basta con inyectar alertas de prueba y cronometrar, sin construir nada nuevo. |
+| EX-06 | EQ-02: dispositivos y cobertura de los conductores | Encuesta corta + medición de señal en campo | Pregunta exploratoria de caracterización; una encuesta y una medición de señal son más simples que instrumentar el celular de cada conductor. |
+| EX-07 | H-06 (BQ-06): el sensor cuenta con precisión aceptable | Conteo manual de referencia en paralelo al sensor | El sensor ya está instalado; comparar contra un conteo manual es la forma más simple de validar su precisión real. |
+| EX-08 | H-04 (BQ-04): las empresas pagarían S/ 99 | Demostración en vivo + pregunta directa de disposición de pago | Preguntar directamente tras ver el sistema funcionando es más simple y realista que una encuesta sin contexto. |
+| EX-09 | H-07 (BQ-07): el seguimiento se percibe como protección | Demostración + escala Likert | Una escala Likert corta tras ver la función es suficiente para contrastar percepción de protección vs. vigilancia. |
+| EX-10 | H-05 (BQ-05): la verificación no retrasa el inicio de jornada | Cronometraje del flujo ya implementado en producción | El flujo de verificación ya existe (8.3); medirlo en campo es más simple que simular un flujo aparte. |
 
 _Tabla 16. Selección de métodos - Elaboración propia._
 
@@ -995,7 +1176,7 @@ Las entrevistas de exploración sugieren que conviene indagar si el agresor podr
 
 El estudio exploratorio prevé entrevistar de forma confidencial a seis conductores de distintas rutas y turnos, entre ellos al menos una conductora, antes de mostrar o describir el botón de alerta. Los escenarios hipotéticos incluyen cobro de cupo, asalto, acoso a una pasajera y un desperfecto mecánico. Los conductores que también participen en EX-03 deben completar primero la entrevista y participar en días distintos. Los registros disponibles carecen de notas y de codificación por participante y escenario. Por ello se desconocen la muestra efectiva, los motivos de no uso, su frecuencia, los cambios de diseño o de protocolo sugeridos y si se alcanzó la saturación temática. Este estudio carece de hipótesis y de umbral numérico de éxito. Se necesitan respuestas anonimizadas por escenario para identificar cuándo los conductores evitarían usar el botón y qué cambios considerarían suficientes para usarlo.
 
-**Interpretación general.** La prueba funcional aporta evidencia sobre el envío y el registro de una alerta en la aplicación web desplegada. Las entrevistas de exploración explican por qué es necesario investigar los tiempos de respuesta y la discreción del botón. Sigue pendiente establecer si la alerta supera a la llamada en rapidez y fiabilidad, si se puede activar sin ser detectada, por qué se evitaría su uso en cada escenario y si Avisum reduce el tiempo de respuesta ante incidentes. H-01 y H-02 carecen de observaciones suficientes para una decisión estadística. Las acciones previstas en la tabla 17 se evaluarán cuando se pueda contrastar cada resultado con su umbral. La prioridad inmediata es recuperar los registros de cada caso e intento de los protocolos ya definidos.
+**Interpretación general.** La prueba funcional aporta evidencia sobre el envío y el registro de una alerta en la aplicación web desplegada. Las entrevistas de exploración explican por qué es necesario investigar los tiempos de respuesta y la discreción del botón. Sigue pendiente establecer si la alerta supera a la llamada en rapidez y fiabilidad, si se puede activar sin ser detectada, por qué se evitaría su uso en cada escenario y si Avisum reduce el tiempo de respuesta ante incidentes. H-01 y H-02 carecen de observaciones suficientes para una decisión estadística; lo mismo aplica a H-03 a H-07, cuyas tarjetas (EX-05 a EX-10) ya están diseñadas pero tampoco se han ejecutado en campo. Las acciones previstas en la tabla 17 se evaluarán cuando se pueda contrastar cada resultado con su umbral. La prioridad inmediata es recuperar los registros de cada caso e intento de los diez protocolos ya definidos.
 
 **Main Decision (resumen por hipótesis).** La siguiente tabla reúne, en una sola fila por hipótesis, el estado de decisión que resulta de todo lo discutido arriba. Ninguna hipótesis llega a "Rechazada" ni a "No rechazada" porque, como se explicó, falta el registro de campo; se usa "Pendiente" para distinguir eso de un resultado negativo.
 
@@ -1003,13 +1184,15 @@ El estudio exploratorio prevé entrevistar de forma confidencial a seis conducto
 |---|---|---|---|---|
 | H-01 | BQ-02 | EX-02 | ST-07/ST-09 confirman que el envío y el registro de una alerta funcionan en el entorno desplegado; no hay eventos de latencia ni de entrega por condición de red. | **Pendiente.** No se puede rechazar ni dejar de rechazar H0; faltan las 90 alertas y las 10 llamadas de control. |
 | H-02 | BQ-01 | EX-03 | Solo hay una captura de la pantalla de confirmación y testimonios cualitativos sobre la necesidad de discreción. | **Pendiente.** Faltan las fichas de observador con tiempo, toques y detección por conductor. |
-| H-03 | BQ-03 | Diferido | Capturas del panel y comentarios favorables de las entrevistas de validación. | **No evaluada.** El experimento de esta hipótesis no se ha diseñado en detalle (Tabla 9, puesto 5). |
-| H-04 | BQ-04 | Diferido | El costo aparece como barrera mencionada en las entrevistas iniciales (2.2.2). | **No evaluada.** Falta ejecutar la demo con las 5 empresas y registrar su respuesta directa. |
-| H-05 | BQ-05 | Diferido | El flujo de verificación está implementado y documentado (8.3). | **No evaluada.** Falta cronometrar el tiempo real de verificación por conductor. |
-| H-06 | BQ-06 | Diferido | El sensor y el registro de conteo están implementados. | **No evaluada.** Falta el conteo manual de referencia emparejado con el del sensor. |
-| H-07 | BQ-07 | Diferido | Las pantallas de seguimiento existen; hay comentarios generales en las validaciones. | **No evaluada.** Falta la puntuación Likert por conductor tras conocer la función. |
+| H-03 | BQ-03 | EX-05 | Capturas del panel y comentarios favorables de las entrevistas de validación; sin cronometraje de campo. | **Pendiente.** Tarjeta ya diseñada (EX-05); falta ejecutarla con operadores reales. |
+| H-04 | BQ-04 | EX-08 | El costo aparece como barrera mencionada en las entrevistas iniciales (2.2.2). | **Pendiente.** Tarjeta ya diseñada (EX-08); falta ejecutar la demo con las 5 empresas y registrar su respuesta directa. |
+| H-05 | BQ-05 | EX-10 | El flujo de verificación está implementado y documentado (8.3). | **Pendiente.** Tarjeta ya diseñada (EX-10); falta cronometrar el tiempo real de verificación por conductor. |
+| H-06 | BQ-06 | EX-07 | El sensor y el registro de conteo están implementados. | **Pendiente.** Tarjeta ya diseñada (EX-07); falta el conteo manual de referencia emparejado con el del sensor. |
+| H-07 | BQ-07 | EX-09 | Las pantallas de seguimiento existen; hay comentarios generales en las validaciones. | **Pendiente.** Tarjeta ya diseñada (EX-09); falta la puntuación Likert por conductor tras conocer la función. |
+| EQ-02 | — (exploratoria) | EX-06 | Sin datos de campo sobre dispositivos o cobertura real. | **Sin cerrar.** Tarjeta ya diseñada (EX-06); falta la encuesta y la medición de señal. |
 | EQ-01 | — (exploratoria) | EX-01 | Testimonios de empresas sobre demoras y dependencia de la llamada telefónica. | **Sin cerrar.** Faltan las cronologías con hora del hecho, aviso y primera acción para fijar la línea base de BM-01. |
 | EQ-04 | — (exploratoria) | EX-04 | Impresiones favorables del producto en las validaciones, sin detalle por escenario. | **Sin cerrar.** Faltan las entrevistas codificadas por escenario y la comprobación de saturación temática. |
+| EQ-03 | — (exploratoria) | Diferido | Ninguna; es la única pregunta del backlog sin tarjeta de experimento (Tabla 9, puesto 11). | **No evaluada.** Pendiente de diseño cuando llegue a la cabeza del backlog. |
 
 _Tabla 27.1. Main Decision consolidada por hipótesis - Elaboración propia._
 
@@ -1018,7 +1201,7 @@ _Tabla 27.1. Main Decision consolidada por hipótesis - Elaboración propia._
 - **Validez interna.** En EX-03 el propio observador juzga si detectó o no la activación, lo que introduce un sesgo de evaluador; no se definió un segundo observador ciego para contrastar el juicio. En EX-01 y EX-04 el mismo entrevistador aplica el guion a todas las empresas/conductores, lo que puede introducir un estilo de pregunta consistente pero también un sesgo de un solo investigador.
 - **Validez externa.** EX-03 se ejecuta con el vehículo detenido y apagado; el resultado no necesariamente se sostiene con el vehículo en movimiento, que es la condición real de riesgo. La muestra completa del capítulo (5 conductores, 5 empresas) proviene solo de Lima y Callao (Tabla 2, #2), por lo que no representa a conductores o empresas de otras regiones del país. En EX-02, un "conductor simulado" pulsando el botón en un escenario controlado no reproduce el estado de estrés de una emergencia real, lo que puede optimizar artificialmente el tiempo de activación y de reacción.
 - **Validez de constructo.** La "percepción de discreción" (EX-03) y "qué tan probable sería usar la app" (8.3.4.1) se miden con una escala Likert autoreportada, que puede no corresponder al comportamiento real bajo amenaza. La prueba funcional ST-07/ST-09 valida que el sistema registra una alerta, pero no es un constructo equivalente a "la alerta es más rápida y confiable que una llamada" (H-01), que exige latencia y tasa de entrega, no solo funcionamiento.
-- **Validez de conclusión.** Con cero observaciones de campo recogidas para EX-02 y EX-03, cualquier prueba estadística (Wilcoxon, Mann-Whitney, Clopper-Pearson, sección 8.2.7) no tiene datos sobre los cuales aplicarse; el tamaño de muestra planeado para EX-03 (5 conductores) es, además, pequeño para generalizar incluso si se recolectara, como ya advierte la Tabla 15 ("los intentos de un mismo conductor no son independientes").
+- **Validez de conclusión.** Con cero observaciones de campo recogidas para EX-02 y EX-03, cualquier prueba estadística (Wilcoxon, Mann-Whitney, Clopper-Pearson, sección 8.2.7) no tiene datos sobre los cuales aplicarse; el tamaño de muestra planeado para EX-03 (5 conductores) es, además, pequeño para generalizar incluso si se recolectara, como ya advierte la Tabla 15 ("los intentos de un mismo conductor no son independientes"). La misma limitación de muestra pequeña se repite en EX-05, EX-08 y EX-09 (5 operadores, empresas o conductores cada uno): son suficientes para una decisión formativa de "seguir / ajustar / descartar", pero no para una generalización estadística estricta.
 
 ### 8.4.2. Re-scored and Re-prioritized Question Backlog
 
@@ -1050,11 +1233,11 @@ Las 11 preguntas siguen abiertas. Las cuatro que cuentan con tarjeta experimenta
 
 Estas conclusiones son específicas de la fase de Experimentación (no reemplazan las conclusiones generales del proyecto, que están en el capítulo de Conclusiones del informe).
 
-- **Ninguna de las 7 hipótesis de experimento (H-01 a H-07) fue rechazada ni confirmada.** Las cuatro con tarjeta propia (H-01, H-02 y, de forma indirecta, las exploratorias EQ-01/EQ-04) carecen de los registros de campo necesarios; las tres diferidas (H-03, H-05, H-06, H-07 — más H-04) ni siquiera tienen un experimento ejecutado todavía.
-- **La infraestructura para medir ya existe, pero no se usó en campo.** El plan de tracking (8.2.8), el etiquetado `experiment_session` (8.3) y el endpoint de métricas (US44) están implementados; lo que falta es correr los protocolos de las tarjetas EX-01 a EX-04 con participantes reales y capturar esos eventos.
+- **Las 10 preguntas de mayor prioridad ya tienen tarjeta de experimento (EX-01 a EX-10); solo EQ-03 (puesto 11) sigue sin diseñar.** Ninguna de las 7 hipótesis formales (H-01 a H-07) fue rechazada ni confirmada: todas están diseñadas, pero ninguna se ejecutó todavía en campo.
+- **La infraestructura para medir ya existe, pero no se usó en campo.** El plan de tracking (8.2.8), el etiquetado `experiment_session` (8.3) y el endpoint de métricas (US44) están implementados; lo que falta es correr los diez protocolos (EX-01 a EX-10) con participantes reales y capturar esos eventos.
 - **La prioridad no cambia.** BQ-02 (H-01) sigue en el primer lugar del backlog (Tabla 29) porque sostiene el Business Outcome principal (reducir el tiempo de respuesta); EX-01 debe completarse primero para dar la línea base que hace comparable ese resultado.
 - **El riesgo más alto de validez es EX-03**, por el tamaño de muestra pequeño y por probarse con el vehículo detenido, una condición más favorable que la real.
-- **Próximo paso inmediato:** ejecutar EX-01 y EX-04 (no requieren construir nada) en paralelo, seguidos de EX-02 y EX-03, y completar la Tabla 27.1 con resultados reales en la siguiente iteración del informe.
+- **Próximo paso inmediato:** ejecutar primero EX-01, EX-04 y EX-06 (no requieren construir nada), en paralelo; luego EX-02 y EX-03 (ya en campo); y por último EX-05, EX-07, EX-08, EX-09 y EX-10, que dependen de agendar operadores, empresas y conductores. Completar la Tabla 27.1 con resultados reales en la siguiente iteración del informe, y recién entonces diseñar la tarjeta de EQ-03.
 
 ## 8.5. Continuous learning
 
